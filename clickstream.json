@@ -1,0 +1,6002 @@
+[
+    {
+        "event_id": "EVT_500000",
+        "user_id": "USR_1083",
+        "page": "profile",
+        "event_time": "2026-02-27 05:28:00"
+    },
+    {
+        "event_id": "EVT_500001",
+        "user_id": "USR_1009",
+        "page": "home",
+        "event_time": "2026-03-17 00:20:00"
+    },
+    {
+        "event_id": "EVT_500002",
+        "user_id": "USR_1033",
+        "page": "home",
+        "event_time": "2026-01-19 10:10:00"
+    },
+    {
+        "event_id": "EVT_500003",
+        "user_id": "USR_1048",
+        "page": "search",
+        "event_time": "2026-01-20 17:57:00"
+    },
+    {
+        "event_id": "EVT_500004",
+        "user_id": "USR_1011",
+        "page": "product_details",
+        "event_time": "2026-06-02 19:57:00"
+    },
+    {
+        "event_id": "EVT_500005",
+        "user_id": "USR_1061",
+        "page": "profile",
+        "event_time": "2026-01-08 13:41:00"
+    },
+    {
+        "event_id": "EVT_500006",
+        "user_id": "USR_1021",
+        "page": "checkout",
+        "event_time": "2026-04-22 05:03:00"
+    },
+    {
+        "event_id": "EVT_500007",
+        "user_id": "USR_1012",
+        "page": "product_details",
+        "event_time": "2026-02-22 06:26:00"
+    },
+    {
+        "event_id": "EVT_500008",
+        "user_id": "USR_1089",
+        "page": "checkout",
+        "event_time": "2026-05-19 08:42:00"
+    },
+    {
+        "event_id": "EVT_500009",
+        "user_id": "USR_1036",
+        "page": "product_details",
+        "event_time": "2026-03-02 03:03:00"
+    },
+    {
+        "event_id": "EVT_500010",
+        "user_id": "USR_1050",
+        "page": "checkout",
+        "event_time": "2026-05-21 15:09:00"
+    },
+    {
+        "event_id": "EVT_500011",
+        "user_id": "USR_1006",
+        "page": "product_details",
+        "event_time": "2026-01-01 13:05:00"
+    },
+    {
+        "event_id": "EVT_500012",
+        "user_id": "USR_1037",
+        "page": "profile",
+        "event_time": "2026-06-10 19:30:00"
+    },
+    {
+        "event_id": "EVT_500013",
+        "user_id": "USR_1025",
+        "page": "home",
+        "event_time": "2026-01-07 06:10:00"
+    },
+    {
+        "event_id": "EVT_500014",
+        "user_id": "USR_1081",
+        "page": "product_details",
+        "event_time": "2026-01-21 15:54:00"
+    },
+    {
+        "event_id": "EVT_500015",
+        "user_id": "USR_1014",
+        "page": "product_details",
+        "event_time": "2026-04-12 15:31:00"
+    },
+    {
+        "event_id": "EVT_500016",
+        "user_id": "USR_1084",
+        "page": "product_details",
+        "event_time": "2026-01-24 20:34:00"
+    },
+    {
+        "event_id": "EVT_500017",
+        "user_id": "USR_1049",
+        "page": "search",
+        "event_time": "2026-04-05 12:23:00"
+    },
+    {
+        "event_id": "EVT_500018",
+        "user_id": "USR_1023",
+        "page": "cart",
+        "event_time": "2026-01-12 08:28:00"
+    },
+    {
+        "event_id": "EVT_500019",
+        "user_id": "USR_1059",
+        "page": "product_details",
+        "event_time": "2026-02-27 08:36:00"
+    },
+    {
+        "event_id": "EVT_500020",
+        "user_id": "USR_1007",
+        "page": "search",
+        "event_time": "2026-06-28 21:06:00"
+    },
+    {
+        "event_id": "EVT_500021",
+        "user_id": "USR_1010",
+        "page": "profile",
+        "event_time": "2026-03-30 17:26:00"
+    },
+    {
+        "event_id": "EVT_500022",
+        "user_id": "USR_1096",
+        "page": "checkout",
+        "event_time": "2026-02-28 17:03:00"
+    },
+    {
+        "event_id": "EVT_500023",
+        "user_id": "USR_1049",
+        "page": "checkout",
+        "event_time": "2026-04-18 17:43:00"
+    },
+    {
+        "event_id": "EVT_500024",
+        "user_id": "USR_1060",
+        "page": "checkout",
+        "event_time": "2026-03-02 15:19:00"
+    },
+    {
+        "event_id": "EVT_500025",
+        "user_id": "USR_1010",
+        "page": "cart",
+        "event_time": "2026-01-09 16:36:00"
+    },
+    {
+        "event_id": "EVT_500026",
+        "user_id": "USR_1066",
+        "page": "checkout",
+        "event_time": "2026-06-23 19:09:00"
+    },
+    {
+        "event_id": "EVT_500027",
+        "user_id": "USR_1015",
+        "page": "cart",
+        "event_time": "2026-02-14 05:13:00"
+    },
+    {
+        "event_id": "EVT_500028",
+        "user_id": "USR_1024",
+        "page": "search",
+        "event_time": "2026-01-11 13:05:00"
+    },
+    {
+        "event_id": "EVT_500029",
+        "user_id": "USR_1087",
+        "page": "cart",
+        "event_time": "2026-02-21 20:09:00"
+    },
+    {
+        "event_id": "EVT_500030",
+        "user_id": "USR_1076",
+        "page": "product_details",
+        "event_time": "2026-03-23 23:58:00"
+    },
+    {
+        "event_id": "EVT_500031",
+        "user_id": "USR_1008",
+        "page": "home",
+        "event_time": "2026-04-10 17:25:00"
+    },
+    {
+        "event_id": "EVT_500032",
+        "user_id": "USR_1070",
+        "page": "product_details",
+        "event_time": "2026-03-12 16:29:00"
+    },
+    {
+        "event_id": "EVT_500033",
+        "user_id": "USR_1001",
+        "page": "profile",
+        "event_time": "2026-06-09 18:33:00"
+    },
+    {
+        "event_id": "EVT_500034",
+        "user_id": "USR_1053",
+        "page": "home",
+        "event_time": "2026-04-17 04:09:00"
+    },
+    {
+        "event_id": "EVT_500035",
+        "user_id": "USR_1072",
+        "page": "checkout",
+        "event_time": "2026-05-30 03:59:00"
+    },
+    {
+        "event_id": "EVT_500036",
+        "user_id": "USR_1013",
+        "page": "checkout",
+        "event_time": "2026-01-26 09:55:00"
+    },
+    {
+        "event_id": "EVT_500037",
+        "user_id": "USR_1068",
+        "page": "product_details",
+        "event_time": "2026-04-16 08:24:00"
+    },
+    {
+        "event_id": "EVT_500038",
+        "user_id": "USR_1083",
+        "page": "cart",
+        "event_time": "2026-05-27 19:30:00"
+    },
+    {
+        "event_id": "EVT_500039",
+        "user_id": "USR_1004",
+        "page": "search",
+        "event_time": "2026-03-12 12:09:00"
+    },
+    {
+        "event_id": "EVT_500040",
+        "user_id": "USR_1079",
+        "page": "checkout",
+        "event_time": "2026-06-24 22:25:00"
+    },
+    {
+        "event_id": "EVT_500041",
+        "user_id": "USR_1004",
+        "page": "cart",
+        "event_time": "2026-03-26 22:15:00"
+    },
+    {
+        "event_id": "EVT_500042",
+        "user_id": "USR_1006",
+        "page": "profile",
+        "event_time": "2026-05-02 08:57:00"
+    },
+    {
+        "event_id": "EVT_500043",
+        "user_id": "USR_1047",
+        "page": "home",
+        "event_time": "2026-03-28 09:19:00"
+    },
+    {
+        "event_id": "EVT_500044",
+        "user_id": "USR_1035",
+        "page": "cart",
+        "event_time": "2026-06-28 21:06:00"
+    },
+    {
+        "event_id": "EVT_500045",
+        "user_id": "USR_1029",
+        "page": "search",
+        "event_time": "2026-03-18 23:28:00"
+    },
+    {
+        "event_id": "EVT_500046",
+        "user_id": "USR_1099",
+        "page": "product_details",
+        "event_time": "2026-03-10 23:26:00"
+    },
+    {
+        "event_id": "EVT_500047",
+        "user_id": "USR_1077",
+        "page": "profile",
+        "event_time": "2026-01-23 06:28:00"
+    },
+    {
+        "event_id": "EVT_500048",
+        "user_id": "USR_1027",
+        "page": "cart",
+        "event_time": "2026-05-05 16:55:00"
+    },
+    {
+        "event_id": "EVT_500049",
+        "user_id": "USR_1047",
+        "page": "home",
+        "event_time": "2026-05-12 05:04:00"
+    },
+    {
+        "event_id": "EVT_500050",
+        "user_id": "USR_1039",
+        "page": "profile",
+        "event_time": "2026-05-10 12:08:00"
+    },
+    {
+        "event_id": "EVT_500051",
+        "user_id": "USR_1099",
+        "page": "checkout",
+        "event_time": "2026-05-26 00:11:00"
+    },
+    {
+        "event_id": "EVT_500052",
+        "user_id": "USR_1024",
+        "page": "search",
+        "event_time": "2026-01-15 07:02:00"
+    },
+    {
+        "event_id": "EVT_500053",
+        "user_id": "USR_1058",
+        "page": "home",
+        "event_time": "2026-04-03 22:12:00"
+    },
+    {
+        "event_id": "EVT_500054",
+        "user_id": "USR_1035",
+        "page": "product_details",
+        "event_time": "2026-04-29 16:25:00"
+    },
+    {
+        "event_id": "EVT_500055",
+        "user_id": "USR_1081",
+        "page": "home",
+        "event_time": "2026-06-24 00:15:00"
+    },
+    {
+        "event_id": "EVT_500056",
+        "user_id": "USR_1047",
+        "page": "cart",
+        "event_time": "2026-06-02 14:11:00"
+    },
+    {
+        "event_id": "EVT_500057",
+        "user_id": "USR_1060",
+        "page": "checkout",
+        "event_time": "2026-05-22 11:22:00"
+    },
+    {
+        "event_id": "EVT_500058",
+        "user_id": "USR_1020",
+        "page": "product_details",
+        "event_time": "2026-06-26 02:18:00"
+    },
+    {
+        "event_id": "EVT_500059",
+        "user_id": "USR_1003",
+        "page": "cart",
+        "event_time": "2026-01-13 05:54:00"
+    },
+    {
+        "event_id": "EVT_500060",
+        "user_id": "USR_1073",
+        "page": "search",
+        "event_time": "2026-02-26 20:14:00"
+    },
+    {
+        "event_id": "EVT_500061",
+        "user_id": "USR_1086",
+        "page": "search",
+        "event_time": "2026-03-10 20:26:00"
+    },
+    {
+        "event_id": "EVT_500062",
+        "user_id": "USR_1065",
+        "page": "home",
+        "event_time": "2026-06-24 00:30:00"
+    },
+    {
+        "event_id": "EVT_500063",
+        "user_id": "USR_1016",
+        "page": "profile",
+        "event_time": "2026-02-14 19:51:00"
+    },
+    {
+        "event_id": "EVT_500064",
+        "user_id": "USR_1001",
+        "page": "search",
+        "event_time": "2026-03-06 19:51:00"
+    },
+    {
+        "event_id": "EVT_500065",
+        "user_id": "USR_1039",
+        "page": "profile",
+        "event_time": "2026-06-14 08:27:00"
+    },
+    {
+        "event_id": "EVT_500066",
+        "user_id": "USR_1048",
+        "page": "product_details",
+        "event_time": "2026-04-28 08:13:00"
+    },
+    {
+        "event_id": "EVT_500067",
+        "user_id": "USR_1059",
+        "page": "product_details",
+        "event_time": "2026-06-23 16:52:00"
+    },
+    {
+        "event_id": "EVT_500068",
+        "user_id": "USR_1079",
+        "page": "cart",
+        "event_time": "2026-05-30 03:00:00"
+    },
+    {
+        "event_id": "EVT_500069",
+        "user_id": "USR_1065",
+        "page": "profile",
+        "event_time": "2026-04-06 17:41:00"
+    },
+    {
+        "event_id": "EVT_500070",
+        "user_id": "USR_1076",
+        "page": "checkout",
+        "event_time": "2026-03-14 09:43:00"
+    },
+    {
+        "event_id": "EVT_500071",
+        "user_id": "USR_1013",
+        "page": "cart",
+        "event_time": "2026-01-17 10:17:00"
+    },
+    {
+        "event_id": "EVT_500072",
+        "user_id": "USR_1081",
+        "page": "product_details",
+        "event_time": "2026-03-12 08:41:00"
+    },
+    {
+        "event_id": "EVT_500073",
+        "user_id": "USR_1091",
+        "page": "profile",
+        "event_time": "2026-03-18 06:09:00"
+    },
+    {
+        "event_id": "EVT_500074",
+        "user_id": "USR_1066",
+        "page": "search",
+        "event_time": "2026-01-15 19:25:00"
+    },
+    {
+        "event_id": "EVT_500075",
+        "user_id": "USR_1084",
+        "page": "product_details",
+        "event_time": "2026-06-24 04:46:00"
+    },
+    {
+        "event_id": "EVT_500076",
+        "user_id": "USR_1003",
+        "page": "profile",
+        "event_time": "2026-05-08 09:16:00"
+    },
+    {
+        "event_id": "EVT_500077",
+        "user_id": "USR_1053",
+        "page": "cart",
+        "event_time": "2026-04-10 23:02:00"
+    },
+    {
+        "event_id": "EVT_500078",
+        "user_id": "USR_1074",
+        "page": "profile",
+        "event_time": "2026-05-27 06:21:00"
+    },
+    {
+        "event_id": "EVT_500079",
+        "user_id": "USR_1092",
+        "page": "profile",
+        "event_time": "2026-02-26 21:34:00"
+    },
+    {
+        "event_id": "EVT_500080",
+        "user_id": "USR_1081",
+        "page": "cart",
+        "event_time": "2026-06-21 11:32:00"
+    },
+    {
+        "event_id": "EVT_500081",
+        "user_id": "USR_1038",
+        "page": "search",
+        "event_time": "2026-06-18 17:11:00"
+    },
+    {
+        "event_id": "EVT_500082",
+        "user_id": "USR_1037",
+        "page": "home",
+        "event_time": "2026-05-01 04:47:00"
+    },
+    {
+        "event_id": "EVT_500083",
+        "user_id": "USR_1033",
+        "page": "profile",
+        "event_time": "2026-05-24 05:43:00"
+    },
+    {
+        "event_id": "EVT_500084",
+        "user_id": "USR_1042",
+        "page": "profile",
+        "event_time": "2026-01-23 07:22:00"
+    },
+    {
+        "event_id": "EVT_500085",
+        "user_id": "USR_1028",
+        "page": "profile",
+        "event_time": "2026-03-20 13:50:00"
+    },
+    {
+        "event_id": "EVT_500086",
+        "user_id": "USR_1042",
+        "page": "product_details",
+        "event_time": "2026-03-08 18:18:00"
+    },
+    {
+        "event_id": "EVT_500087",
+        "user_id": "USR_1059",
+        "page": "home",
+        "event_time": "2026-05-01 01:55:00"
+    },
+    {
+        "event_id": "EVT_500088",
+        "user_id": "USR_1081",
+        "page": "checkout",
+        "event_time": "2026-05-29 19:04:00"
+    },
+    {
+        "event_id": "EVT_500089",
+        "user_id": "USR_1060",
+        "page": "search",
+        "event_time": "2026-05-09 03:55:00"
+    },
+    {
+        "event_id": "EVT_500090",
+        "user_id": "USR_1087",
+        "page": "cart",
+        "event_time": "2026-05-16 09:26:00"
+    },
+    {
+        "event_id": "EVT_500091",
+        "user_id": "USR_1006",
+        "page": "search",
+        "event_time": "2026-02-05 06:21:00"
+    },
+    {
+        "event_id": "EVT_500092",
+        "user_id": "USR_1052",
+        "page": "checkout",
+        "event_time": "2026-04-28 04:20:00"
+    },
+    {
+        "event_id": "EVT_500093",
+        "user_id": "USR_1091",
+        "page": "search",
+        "event_time": "2026-01-21 15:21:00"
+    },
+    {
+        "event_id": "EVT_500094",
+        "user_id": "USR_1080",
+        "page": "search",
+        "event_time": "2026-03-22 20:03:00"
+    },
+    {
+        "event_id": "EVT_500095",
+        "user_id": "USR_1000",
+        "page": "cart",
+        "event_time": "2026-03-12 06:48:00"
+    },
+    {
+        "event_id": "EVT_500096",
+        "user_id": "USR_1099",
+        "page": "search",
+        "event_time": "2026-05-28 05:31:00"
+    },
+    {
+        "event_id": "EVT_500097",
+        "user_id": "USR_1097",
+        "page": "home",
+        "event_time": "2026-02-03 19:27:00"
+    },
+    {
+        "event_id": "EVT_500098",
+        "user_id": "USR_1081",
+        "page": "cart",
+        "event_time": "2026-04-14 13:30:00"
+    },
+    {
+        "event_id": "EVT_500099",
+        "user_id": "USR_1049",
+        "page": "home",
+        "event_time": "2026-01-10 17:12:00"
+    },
+    {
+        "event_id": "EVT_500100",
+        "user_id": "USR_1093",
+        "page": "product_details",
+        "event_time": "2026-01-04 10:48:00"
+    },
+    {
+        "event_id": "EVT_500101",
+        "user_id": "USR_1067",
+        "page": "search",
+        "event_time": "2026-01-05 21:00:00"
+    },
+    {
+        "event_id": "EVT_500102",
+        "user_id": "USR_1080",
+        "page": "profile",
+        "event_time": "2026-03-05 07:44:00"
+    },
+    {
+        "event_id": "EVT_500103",
+        "user_id": "USR_1044",
+        "page": "product_details",
+        "event_time": "2026-02-03 03:24:00"
+    },
+    {
+        "event_id": "EVT_500104",
+        "user_id": "USR_1064",
+        "page": "checkout",
+        "event_time": "2026-03-20 05:04:00"
+    },
+    {
+        "event_id": "EVT_500105",
+        "user_id": "USR_1005",
+        "page": "product_details",
+        "event_time": "2026-03-16 14:46:00"
+    },
+    {
+        "event_id": "EVT_500106",
+        "user_id": "USR_1066",
+        "page": "checkout",
+        "event_time": "2026-05-15 10:27:00"
+    },
+    {
+        "event_id": "EVT_500107",
+        "user_id": "USR_1087",
+        "page": "search",
+        "event_time": "2026-03-29 15:22:00"
+    },
+    {
+        "event_id": "EVT_500108",
+        "user_id": "USR_1096",
+        "page": "search",
+        "event_time": "2026-02-12 12:01:00"
+    },
+    {
+        "event_id": "EVT_500109",
+        "user_id": "USR_1029",
+        "page": "search",
+        "event_time": "2026-02-03 06:46:00"
+    },
+    {
+        "event_id": "EVT_500110",
+        "user_id": "USR_1002",
+        "page": "checkout",
+        "event_time": "2026-05-10 05:07:00"
+    },
+    {
+        "event_id": "EVT_500111",
+        "user_id": "USR_1046",
+        "page": "profile",
+        "event_time": "2026-06-16 01:24:00"
+    },
+    {
+        "event_id": "EVT_500112",
+        "user_id": "USR_1081",
+        "page": "product_details",
+        "event_time": "2026-05-17 19:03:00"
+    },
+    {
+        "event_id": "EVT_500113",
+        "user_id": "USR_1076",
+        "page": "home",
+        "event_time": "2026-06-19 03:41:00"
+    },
+    {
+        "event_id": "EVT_500114",
+        "user_id": "USR_1002",
+        "page": "home",
+        "event_time": "2026-06-26 03:26:00"
+    },
+    {
+        "event_id": "EVT_500115",
+        "user_id": "USR_1056",
+        "page": "cart",
+        "event_time": "2026-02-01 17:16:00"
+    },
+    {
+        "event_id": "EVT_500116",
+        "user_id": "USR_1060",
+        "page": "profile",
+        "event_time": "2026-02-09 06:44:00"
+    },
+    {
+        "event_id": "EVT_500117",
+        "user_id": "USR_1087",
+        "page": "profile",
+        "event_time": "2026-01-03 09:26:00"
+    },
+    {
+        "event_id": "EVT_500118",
+        "user_id": "USR_1084",
+        "page": "home",
+        "event_time": "2026-06-19 16:17:00"
+    },
+    {
+        "event_id": "EVT_500119",
+        "user_id": "USR_1079",
+        "page": "checkout",
+        "event_time": "2026-06-29 04:26:00"
+    },
+    {
+        "event_id": "EVT_500120",
+        "user_id": "USR_1013",
+        "page": "checkout",
+        "event_time": "2026-06-08 03:18:00"
+    },
+    {
+        "event_id": "EVT_500121",
+        "user_id": "USR_1014",
+        "page": "home",
+        "event_time": "2026-05-08 06:38:00"
+    },
+    {
+        "event_id": "EVT_500122",
+        "user_id": "USR_1025",
+        "page": "product_details",
+        "event_time": "2026-05-14 06:22:00"
+    },
+    {
+        "event_id": "EVT_500123",
+        "user_id": "USR_1090",
+        "page": "cart",
+        "event_time": "2026-03-17 05:02:00"
+    },
+    {
+        "event_id": "EVT_500124",
+        "user_id": "USR_1070",
+        "page": "cart",
+        "event_time": "2026-02-23 22:59:00"
+    },
+    {
+        "event_id": "EVT_500125",
+        "user_id": "USR_1061",
+        "page": "product_details",
+        "event_time": "2026-03-02 00:00:00"
+    },
+    {
+        "event_id": "EVT_500126",
+        "user_id": "USR_1085",
+        "page": "home",
+        "event_time": "2026-01-29 18:42:00"
+    },
+    {
+        "event_id": "EVT_500127",
+        "user_id": "USR_1063",
+        "page": "search",
+        "event_time": "2026-01-24 16:04:00"
+    },
+    {
+        "event_id": "EVT_500128",
+        "user_id": "USR_1092",
+        "page": "profile",
+        "event_time": "2026-01-26 08:41:00"
+    },
+    {
+        "event_id": "EVT_500129",
+        "user_id": "USR_1029",
+        "page": "cart",
+        "event_time": "2026-03-17 08:29:00"
+    },
+    {
+        "event_id": "EVT_500130",
+        "user_id": "USR_1006",
+        "page": "home",
+        "event_time": "2026-02-14 01:54:00"
+    },
+    {
+        "event_id": "EVT_500131",
+        "user_id": "USR_1037",
+        "page": "product_details",
+        "event_time": "2026-06-23 10:27:00"
+    },
+    {
+        "event_id": "EVT_500132",
+        "user_id": "USR_1094",
+        "page": "home",
+        "event_time": "2026-01-25 01:00:00"
+    },
+    {
+        "event_id": "EVT_500133",
+        "user_id": "USR_1017",
+        "page": "profile",
+        "event_time": "2026-06-15 05:21:00"
+    },
+    {
+        "event_id": "EVT_500134",
+        "user_id": "USR_1045",
+        "page": "cart",
+        "event_time": "2026-06-09 08:56:00"
+    },
+    {
+        "event_id": "EVT_500135",
+        "user_id": "USR_1093",
+        "page": "home",
+        "event_time": "2026-04-06 10:11:00"
+    },
+    {
+        "event_id": "EVT_500136",
+        "user_id": "USR_1014",
+        "page": "cart",
+        "event_time": "2026-04-13 14:17:00"
+    },
+    {
+        "event_id": "EVT_500137",
+        "user_id": "USR_1049",
+        "page": "profile",
+        "event_time": "2026-05-03 13:41:00"
+    },
+    {
+        "event_id": "EVT_500138",
+        "user_id": "USR_1021",
+        "page": "home",
+        "event_time": "2026-02-03 22:46:00"
+    },
+    {
+        "event_id": "EVT_500139",
+        "user_id": "USR_1007",
+        "page": "search",
+        "event_time": "2026-01-27 13:58:00"
+    },
+    {
+        "event_id": "EVT_500140",
+        "user_id": "USR_1075",
+        "page": "cart",
+        "event_time": "2026-05-26 21:28:00"
+    },
+    {
+        "event_id": "EVT_500141",
+        "user_id": "USR_1023",
+        "page": "checkout",
+        "event_time": "2026-04-08 11:39:00"
+    },
+    {
+        "event_id": "EVT_500142",
+        "user_id": "USR_1003",
+        "page": "profile",
+        "event_time": "2026-02-03 15:58:00"
+    },
+    {
+        "event_id": "EVT_500143",
+        "user_id": "USR_1062",
+        "page": "home",
+        "event_time": "2026-04-16 14:02:00"
+    },
+    {
+        "event_id": "EVT_500144",
+        "user_id": "USR_1008",
+        "page": "product_details",
+        "event_time": "2026-06-17 10:00:00"
+    },
+    {
+        "event_id": "EVT_500145",
+        "user_id": "USR_1090",
+        "page": "profile",
+        "event_time": "2026-05-15 23:36:00"
+    },
+    {
+        "event_id": "EVT_500146",
+        "user_id": "USR_1092",
+        "page": "checkout",
+        "event_time": "2026-02-27 21:55:00"
+    },
+    {
+        "event_id": "EVT_500147",
+        "user_id": "USR_1043",
+        "page": "checkout",
+        "event_time": "2026-05-14 22:44:00"
+    },
+    {
+        "event_id": "EVT_500148",
+        "user_id": "USR_1079",
+        "page": "home",
+        "event_time": "2026-04-21 21:46:00"
+    },
+    {
+        "event_id": "EVT_500149",
+        "user_id": "USR_1031",
+        "page": "cart",
+        "event_time": "2026-03-30 21:43:00"
+    },
+    {
+        "event_id": "EVT_500150",
+        "user_id": "USR_1082",
+        "page": "cart",
+        "event_time": "2026-02-08 17:57:00"
+    },
+    {
+        "event_id": "EVT_500151",
+        "user_id": "USR_1078",
+        "page": "home",
+        "event_time": "2026-01-03 20:59:00"
+    },
+    {
+        "event_id": "EVT_500152",
+        "user_id": "USR_1020",
+        "page": "checkout",
+        "event_time": "2026-05-01 15:55:00"
+    },
+    {
+        "event_id": "EVT_500153",
+        "user_id": "USR_1021",
+        "page": "home",
+        "event_time": "2026-05-06 10:15:00"
+    },
+    {
+        "event_id": "EVT_500154",
+        "user_id": "USR_1042",
+        "page": "product_details",
+        "event_time": "2026-01-13 16:14:00"
+    },
+    {
+        "event_id": "EVT_500155",
+        "user_id": "USR_1070",
+        "page": "profile",
+        "event_time": "2026-04-07 12:52:00"
+    },
+    {
+        "event_id": "EVT_500156",
+        "user_id": "USR_1030",
+        "page": "home",
+        "event_time": "2026-04-28 14:51:00"
+    },
+    {
+        "event_id": "EVT_500157",
+        "user_id": "USR_1073",
+        "page": "cart",
+        "event_time": "2026-01-23 15:28:00"
+    },
+    {
+        "event_id": "EVT_500158",
+        "user_id": "USR_1040",
+        "page": "home",
+        "event_time": "2026-05-08 23:41:00"
+    },
+    {
+        "event_id": "EVT_500159",
+        "user_id": "USR_1002",
+        "page": "home",
+        "event_time": "2026-04-14 13:02:00"
+    },
+    {
+        "event_id": "EVT_500160",
+        "user_id": "USR_1071",
+        "page": "checkout",
+        "event_time": "2026-01-01 02:50:00"
+    },
+    {
+        "event_id": "EVT_500161",
+        "user_id": "USR_1077",
+        "page": "checkout",
+        "event_time": "2026-06-13 09:56:00"
+    },
+    {
+        "event_id": "EVT_500162",
+        "user_id": "USR_1065",
+        "page": "checkout",
+        "event_time": "2026-02-22 20:42:00"
+    },
+    {
+        "event_id": "EVT_500163",
+        "user_id": "USR_1058",
+        "page": "product_details",
+        "event_time": "2026-04-04 01:52:00"
+    },
+    {
+        "event_id": "EVT_500164",
+        "user_id": "USR_1028",
+        "page": "cart",
+        "event_time": "2026-03-26 17:49:00"
+    },
+    {
+        "event_id": "EVT_500165",
+        "user_id": "USR_1079",
+        "page": "checkout",
+        "event_time": "2026-05-02 22:42:00"
+    },
+    {
+        "event_id": "EVT_500166",
+        "user_id": "USR_1046",
+        "page": "profile",
+        "event_time": "2026-04-26 03:06:00"
+    },
+    {
+        "event_id": "EVT_500167",
+        "user_id": "USR_1097",
+        "page": "profile",
+        "event_time": "2026-02-26 00:21:00"
+    },
+    {
+        "event_id": "EVT_500168",
+        "user_id": "USR_1045",
+        "page": "profile",
+        "event_time": "2026-03-16 17:33:00"
+    },
+    {
+        "event_id": "EVT_500169",
+        "user_id": "USR_1047",
+        "page": "profile",
+        "event_time": "2026-01-28 01:57:00"
+    },
+    {
+        "event_id": "EVT_500170",
+        "user_id": "USR_1021",
+        "page": "cart",
+        "event_time": "2026-02-05 22:47:00"
+    },
+    {
+        "event_id": "EVT_500171",
+        "user_id": "USR_1092",
+        "page": "cart",
+        "event_time": "2026-01-28 08:39:00"
+    },
+    {
+        "event_id": "EVT_500172",
+        "user_id": "USR_1025",
+        "page": "search",
+        "event_time": "2026-01-31 12:13:00"
+    },
+    {
+        "event_id": "EVT_500173",
+        "user_id": "USR_1058",
+        "page": "search",
+        "event_time": "2026-03-28 03:48:00"
+    },
+    {
+        "event_id": "EVT_500174",
+        "user_id": "USR_1053",
+        "page": "home",
+        "event_time": "2026-06-12 21:37:00"
+    },
+    {
+        "event_id": "EVT_500175",
+        "user_id": "USR_1015",
+        "page": "cart",
+        "event_time": "2026-04-28 21:37:00"
+    },
+    {
+        "event_id": "EVT_500176",
+        "user_id": "USR_1064",
+        "page": "search",
+        "event_time": "2026-05-08 00:33:00"
+    },
+    {
+        "event_id": "EVT_500177",
+        "user_id": "USR_1094",
+        "page": "home",
+        "event_time": "2026-05-22 13:53:00"
+    },
+    {
+        "event_id": "EVT_500178",
+        "user_id": "USR_1074",
+        "page": "cart",
+        "event_time": "2026-05-11 05:44:00"
+    },
+    {
+        "event_id": "EVT_500179",
+        "user_id": "USR_1074",
+        "page": "search",
+        "event_time": "2026-02-02 03:24:00"
+    },
+    {
+        "event_id": "EVT_500180",
+        "user_id": "USR_1084",
+        "page": "checkout",
+        "event_time": "2026-06-05 10:32:00"
+    },
+    {
+        "event_id": "EVT_500181",
+        "user_id": "USR_1049",
+        "page": "cart",
+        "event_time": "2026-06-05 22:48:00"
+    },
+    {
+        "event_id": "EVT_500182",
+        "user_id": "USR_1031",
+        "page": "product_details",
+        "event_time": "2026-04-12 10:18:00"
+    },
+    {
+        "event_id": "EVT_500183",
+        "user_id": "USR_1057",
+        "page": "search",
+        "event_time": "2026-02-05 13:38:00"
+    },
+    {
+        "event_id": "EVT_500184",
+        "user_id": "USR_1089",
+        "page": "profile",
+        "event_time": "2026-05-12 09:53:00"
+    },
+    {
+        "event_id": "EVT_500185",
+        "user_id": "USR_1089",
+        "page": "checkout",
+        "event_time": "2026-03-22 22:47:00"
+    },
+    {
+        "event_id": "EVT_500186",
+        "user_id": "USR_1070",
+        "page": "profile",
+        "event_time": "2026-02-25 06:13:00"
+    },
+    {
+        "event_id": "EVT_500187",
+        "user_id": "USR_1079",
+        "page": "profile",
+        "event_time": "2026-03-16 21:22:00"
+    },
+    {
+        "event_id": "EVT_500188",
+        "user_id": "USR_1086",
+        "page": "search",
+        "event_time": "2026-06-16 05:32:00"
+    },
+    {
+        "event_id": "EVT_500189",
+        "user_id": "USR_1069",
+        "page": "profile",
+        "event_time": "2026-06-13 10:45:00"
+    },
+    {
+        "event_id": "EVT_500190",
+        "user_id": "USR_1014",
+        "page": "product_details",
+        "event_time": "2026-05-24 15:37:00"
+    },
+    {
+        "event_id": "EVT_500191",
+        "user_id": "USR_1073",
+        "page": "profile",
+        "event_time": "2026-04-17 21:47:00"
+    },
+    {
+        "event_id": "EVT_500192",
+        "user_id": "USR_1068",
+        "page": "product_details",
+        "event_time": "2026-04-19 00:33:00"
+    },
+    {
+        "event_id": "EVT_500193",
+        "user_id": "USR_1013",
+        "page": "home",
+        "event_time": "2026-04-08 04:03:00"
+    },
+    {
+        "event_id": "EVT_500194",
+        "user_id": "USR_1085",
+        "page": "home",
+        "event_time": "2026-02-21 08:48:00"
+    },
+    {
+        "event_id": "EVT_500195",
+        "user_id": "USR_1020",
+        "page": "product_details",
+        "event_time": "2026-06-24 08:09:00"
+    },
+    {
+        "event_id": "EVT_500196",
+        "user_id": "USR_1007",
+        "page": "profile",
+        "event_time": "2026-03-17 06:48:00"
+    },
+    {
+        "event_id": "EVT_500197",
+        "user_id": "USR_1069",
+        "page": "home",
+        "event_time": "2026-04-02 14:06:00"
+    },
+    {
+        "event_id": "EVT_500198",
+        "user_id": "USR_1078",
+        "page": "profile",
+        "event_time": "2026-05-24 07:47:00"
+    },
+    {
+        "event_id": "EVT_500199",
+        "user_id": "USR_1082",
+        "page": "checkout",
+        "event_time": "2026-04-10 07:32:00"
+    },
+    {
+        "event_id": "EVT_500200",
+        "user_id": "USR_1089",
+        "page": "product_details",
+        "event_time": "2026-06-27 21:03:00"
+    },
+    {
+        "event_id": "EVT_500201",
+        "user_id": "USR_1048",
+        "page": "cart",
+        "event_time": "2026-04-17 21:20:00"
+    },
+    {
+        "event_id": "EVT_500202",
+        "user_id": "USR_1070",
+        "page": "home",
+        "event_time": "2026-01-04 23:16:00"
+    },
+    {
+        "event_id": "EVT_500203",
+        "user_id": "USR_1025",
+        "page": "checkout",
+        "event_time": "2026-04-24 07:58:00"
+    },
+    {
+        "event_id": "EVT_500204",
+        "user_id": "USR_1081",
+        "page": "profile",
+        "event_time": "2026-06-15 11:48:00"
+    },
+    {
+        "event_id": "EVT_500205",
+        "user_id": "USR_1075",
+        "page": "checkout",
+        "event_time": "2026-06-04 06:49:00"
+    },
+    {
+        "event_id": "EVT_500206",
+        "user_id": "USR_1092",
+        "page": "search",
+        "event_time": "2026-03-17 14:11:00"
+    },
+    {
+        "event_id": "EVT_500207",
+        "user_id": "USR_1087",
+        "page": "home",
+        "event_time": "2026-02-17 05:47:00"
+    },
+    {
+        "event_id": "EVT_500208",
+        "user_id": "USR_1065",
+        "page": "home",
+        "event_time": "2026-04-07 01:27:00"
+    },
+    {
+        "event_id": "EVT_500209",
+        "user_id": "USR_1035",
+        "page": "checkout",
+        "event_time": "2026-03-09 04:10:00"
+    },
+    {
+        "event_id": "EVT_500210",
+        "user_id": "USR_1074",
+        "page": "product_details",
+        "event_time": "2026-01-02 10:29:00"
+    },
+    {
+        "event_id": "EVT_500211",
+        "user_id": "USR_1090",
+        "page": "search",
+        "event_time": "2026-01-11 04:59:00"
+    },
+    {
+        "event_id": "EVT_500212",
+        "user_id": "USR_1041",
+        "page": "checkout",
+        "event_time": "2026-01-14 20:39:00"
+    },
+    {
+        "event_id": "EVT_500213",
+        "user_id": "USR_1084",
+        "page": "product_details",
+        "event_time": "2026-05-06 18:35:00"
+    },
+    {
+        "event_id": "EVT_500214",
+        "user_id": "USR_1045",
+        "page": "home",
+        "event_time": "2026-03-23 16:14:00"
+    },
+    {
+        "event_id": "EVT_500215",
+        "user_id": "USR_1023",
+        "page": "checkout",
+        "event_time": "2026-01-18 16:10:00"
+    },
+    {
+        "event_id": "EVT_500216",
+        "user_id": "USR_1053",
+        "page": "checkout",
+        "event_time": "2026-05-18 12:05:00"
+    },
+    {
+        "event_id": "EVT_500217",
+        "user_id": "USR_1044",
+        "page": "search",
+        "event_time": "2026-02-24 21:21:00"
+    },
+    {
+        "event_id": "EVT_500218",
+        "user_id": "USR_1042",
+        "page": "product_details",
+        "event_time": "2026-03-17 06:48:00"
+    },
+    {
+        "event_id": "EVT_500219",
+        "user_id": "USR_1079",
+        "page": "checkout",
+        "event_time": "2026-05-02 17:52:00"
+    },
+    {
+        "event_id": "EVT_500220",
+        "user_id": "USR_1096",
+        "page": "profile",
+        "event_time": "2026-01-03 03:42:00"
+    },
+    {
+        "event_id": "EVT_500221",
+        "user_id": "USR_1044",
+        "page": "cart",
+        "event_time": "2026-03-03 20:39:00"
+    },
+    {
+        "event_id": "EVT_500222",
+        "user_id": "USR_1079",
+        "page": "search",
+        "event_time": "2026-01-11 21:56:00"
+    },
+    {
+        "event_id": "EVT_500223",
+        "user_id": "USR_1041",
+        "page": "cart",
+        "event_time": "2026-01-30 12:16:00"
+    },
+    {
+        "event_id": "EVT_500224",
+        "user_id": "USR_1069",
+        "page": "profile",
+        "event_time": "2026-03-14 00:58:00"
+    },
+    {
+        "event_id": "EVT_500225",
+        "user_id": "USR_1066",
+        "page": "product_details",
+        "event_time": "2026-05-12 16:28:00"
+    },
+    {
+        "event_id": "EVT_500226",
+        "user_id": "USR_1062",
+        "page": "home",
+        "event_time": "2026-03-17 20:12:00"
+    },
+    {
+        "event_id": "EVT_500227",
+        "user_id": "USR_1041",
+        "page": "checkout",
+        "event_time": "2026-01-22 03:10:00"
+    },
+    {
+        "event_id": "EVT_500228",
+        "user_id": "USR_1098",
+        "page": "checkout",
+        "event_time": "2026-05-17 00:40:00"
+    },
+    {
+        "event_id": "EVT_500229",
+        "user_id": "USR_1008",
+        "page": "search",
+        "event_time": "2026-06-21 20:49:00"
+    },
+    {
+        "event_id": "EVT_500230",
+        "user_id": "USR_1027",
+        "page": "profile",
+        "event_time": "2026-04-19 03:13:00"
+    },
+    {
+        "event_id": "EVT_500231",
+        "user_id": "USR_1068",
+        "page": "profile",
+        "event_time": "2026-04-22 20:52:00"
+    },
+    {
+        "event_id": "EVT_500232",
+        "user_id": "USR_1009",
+        "page": "profile",
+        "event_time": "2026-06-25 04:01:00"
+    },
+    {
+        "event_id": "EVT_500233",
+        "user_id": "USR_1058",
+        "page": "profile",
+        "event_time": "2026-03-26 01:05:00"
+    },
+    {
+        "event_id": "EVT_500234",
+        "user_id": "USR_1009",
+        "page": "home",
+        "event_time": "2026-02-15 08:35:00"
+    },
+    {
+        "event_id": "EVT_500235",
+        "user_id": "USR_1009",
+        "page": "checkout",
+        "event_time": "2026-02-28 08:26:00"
+    },
+    {
+        "event_id": "EVT_500236",
+        "user_id": "USR_1049",
+        "page": "cart",
+        "event_time": "2026-06-11 12:27:00"
+    },
+    {
+        "event_id": "EVT_500237",
+        "user_id": "USR_1040",
+        "page": "home",
+        "event_time": "2026-04-10 21:07:00"
+    },
+    {
+        "event_id": "EVT_500238",
+        "user_id": "USR_1068",
+        "page": "home",
+        "event_time": "2026-06-14 23:39:00"
+    },
+    {
+        "event_id": "EVT_500239",
+        "user_id": "USR_1008",
+        "page": "profile",
+        "event_time": "2026-05-30 01:44:00"
+    },
+    {
+        "event_id": "EVT_500240",
+        "user_id": "USR_1009",
+        "page": "product_details",
+        "event_time": "2026-05-09 03:18:00"
+    },
+    {
+        "event_id": "EVT_500241",
+        "user_id": "USR_1087",
+        "page": "product_details",
+        "event_time": "2026-06-05 02:18:00"
+    },
+    {
+        "event_id": "EVT_500242",
+        "user_id": "USR_1097",
+        "page": "cart",
+        "event_time": "2026-04-08 12:52:00"
+    },
+    {
+        "event_id": "EVT_500243",
+        "user_id": "USR_1084",
+        "page": "home",
+        "event_time": "2026-05-02 05:34:00"
+    },
+    {
+        "event_id": "EVT_500244",
+        "user_id": "USR_1028",
+        "page": "search",
+        "event_time": "2026-04-11 17:18:00"
+    },
+    {
+        "event_id": "EVT_500245",
+        "user_id": "USR_1081",
+        "page": "search",
+        "event_time": "2026-03-18 21:56:00"
+    },
+    {
+        "event_id": "EVT_500246",
+        "user_id": "USR_1093",
+        "page": "profile",
+        "event_time": "2026-04-06 00:35:00"
+    },
+    {
+        "event_id": "EVT_500247",
+        "user_id": "USR_1071",
+        "page": "search",
+        "event_time": "2026-02-01 01:00:00"
+    },
+    {
+        "event_id": "EVT_500248",
+        "user_id": "USR_1073",
+        "page": "checkout",
+        "event_time": "2026-04-11 17:35:00"
+    },
+    {
+        "event_id": "EVT_500249",
+        "user_id": "USR_1010",
+        "page": "product_details",
+        "event_time": "2026-02-23 23:47:00"
+    },
+    {
+        "event_id": "EVT_500250",
+        "user_id": "USR_1092",
+        "page": "product_details",
+        "event_time": "2026-02-24 13:57:00"
+    },
+    {
+        "event_id": "EVT_500251",
+        "user_id": "USR_1082",
+        "page": "checkout",
+        "event_time": "2026-02-06 05:11:00"
+    },
+    {
+        "event_id": "EVT_500252",
+        "user_id": "USR_1028",
+        "page": "checkout",
+        "event_time": "2026-03-06 06:07:00"
+    },
+    {
+        "event_id": "EVT_500253",
+        "user_id": "USR_1023",
+        "page": "profile",
+        "event_time": "2026-05-26 01:54:00"
+    },
+    {
+        "event_id": "EVT_500254",
+        "user_id": "USR_1096",
+        "page": "checkout",
+        "event_time": "2026-04-29 20:35:00"
+    },
+    {
+        "event_id": "EVT_500255",
+        "user_id": "USR_1009",
+        "page": "product_details",
+        "event_time": "2026-06-21 02:16:00"
+    },
+    {
+        "event_id": "EVT_500256",
+        "user_id": "USR_1012",
+        "page": "search",
+        "event_time": "2026-05-29 15:21:00"
+    },
+    {
+        "event_id": "EVT_500257",
+        "user_id": "USR_1045",
+        "page": "search",
+        "event_time": "2026-06-21 20:15:00"
+    },
+    {
+        "event_id": "EVT_500258",
+        "user_id": "USR_1012",
+        "page": "product_details",
+        "event_time": "2026-06-08 02:57:00"
+    },
+    {
+        "event_id": "EVT_500259",
+        "user_id": "USR_1024",
+        "page": "product_details",
+        "event_time": "2026-05-05 14:21:00"
+    },
+    {
+        "event_id": "EVT_500260",
+        "user_id": "USR_1078",
+        "page": "profile",
+        "event_time": "2026-03-20 22:37:00"
+    },
+    {
+        "event_id": "EVT_500261",
+        "user_id": "USR_1019",
+        "page": "checkout",
+        "event_time": "2026-05-26 11:51:00"
+    },
+    {
+        "event_id": "EVT_500262",
+        "user_id": "USR_1040",
+        "page": "cart",
+        "event_time": "2026-02-13 00:20:00"
+    },
+    {
+        "event_id": "EVT_500263",
+        "user_id": "USR_1031",
+        "page": "search",
+        "event_time": "2026-06-14 13:17:00"
+    },
+    {
+        "event_id": "EVT_500264",
+        "user_id": "USR_1046",
+        "page": "search",
+        "event_time": "2026-06-23 23:21:00"
+    },
+    {
+        "event_id": "EVT_500265",
+        "user_id": "USR_1061",
+        "page": "cart",
+        "event_time": "2026-04-25 11:49:00"
+    },
+    {
+        "event_id": "EVT_500266",
+        "user_id": "USR_1039",
+        "page": "cart",
+        "event_time": "2026-05-22 03:11:00"
+    },
+    {
+        "event_id": "EVT_500267",
+        "user_id": "USR_1082",
+        "page": "checkout",
+        "event_time": "2026-01-21 08:54:00"
+    },
+    {
+        "event_id": "EVT_500268",
+        "user_id": "USR_1017",
+        "page": "checkout",
+        "event_time": "2026-02-20 08:46:00"
+    },
+    {
+        "event_id": "EVT_500269",
+        "user_id": "USR_1080",
+        "page": "home",
+        "event_time": "2026-01-20 00:54:00"
+    },
+    {
+        "event_id": "EVT_500270",
+        "user_id": "USR_1064",
+        "page": "profile",
+        "event_time": "2026-01-08 18:37:00"
+    },
+    {
+        "event_id": "EVT_500271",
+        "user_id": "USR_1051",
+        "page": "checkout",
+        "event_time": "2026-02-24 01:35:00"
+    },
+    {
+        "event_id": "EVT_500272",
+        "user_id": "USR_1033",
+        "page": "checkout",
+        "event_time": "2026-05-19 15:41:00"
+    },
+    {
+        "event_id": "EVT_500273",
+        "user_id": "USR_1099",
+        "page": "search",
+        "event_time": "2026-04-04 12:14:00"
+    },
+    {
+        "event_id": "EVT_500274",
+        "user_id": "USR_1098",
+        "page": "checkout",
+        "event_time": "2026-03-16 04:29:00"
+    },
+    {
+        "event_id": "EVT_500275",
+        "user_id": "USR_1064",
+        "page": "checkout",
+        "event_time": "2026-01-24 12:23:00"
+    },
+    {
+        "event_id": "EVT_500276",
+        "user_id": "USR_1064",
+        "page": "home",
+        "event_time": "2026-06-19 07:54:00"
+    },
+    {
+        "event_id": "EVT_500277",
+        "user_id": "USR_1078",
+        "page": "profile",
+        "event_time": "2026-02-12 16:08:00"
+    },
+    {
+        "event_id": "EVT_500278",
+        "user_id": "USR_1057",
+        "page": "search",
+        "event_time": "2026-02-15 18:36:00"
+    },
+    {
+        "event_id": "EVT_500279",
+        "user_id": "USR_1084",
+        "page": "search",
+        "event_time": "2026-05-04 11:02:00"
+    },
+    {
+        "event_id": "EVT_500280",
+        "user_id": "USR_1028",
+        "page": "cart",
+        "event_time": "2026-03-01 02:16:00"
+    },
+    {
+        "event_id": "EVT_500281",
+        "user_id": "USR_1047",
+        "page": "search",
+        "event_time": "2026-01-11 21:13:00"
+    },
+    {
+        "event_id": "EVT_500282",
+        "user_id": "USR_1066",
+        "page": "product_details",
+        "event_time": "2026-04-10 15:58:00"
+    },
+    {
+        "event_id": "EVT_500283",
+        "user_id": "USR_1058",
+        "page": "home",
+        "event_time": "2026-01-11 20:20:00"
+    },
+    {
+        "event_id": "EVT_500284",
+        "user_id": "USR_1013",
+        "page": "profile",
+        "event_time": "2026-05-14 20:53:00"
+    },
+    {
+        "event_id": "EVT_500285",
+        "user_id": "USR_1035",
+        "page": "profile",
+        "event_time": "2026-03-09 18:34:00"
+    },
+    {
+        "event_id": "EVT_500286",
+        "user_id": "USR_1072",
+        "page": "search",
+        "event_time": "2026-04-07 20:24:00"
+    },
+    {
+        "event_id": "EVT_500287",
+        "user_id": "USR_1046",
+        "page": "checkout",
+        "event_time": "2026-06-17 02:33:00"
+    },
+    {
+        "event_id": "EVT_500288",
+        "user_id": "USR_1032",
+        "page": "cart",
+        "event_time": "2026-02-27 16:25:00"
+    },
+    {
+        "event_id": "EVT_500289",
+        "user_id": "USR_1045",
+        "page": "product_details",
+        "event_time": "2026-05-05 15:56:00"
+    },
+    {
+        "event_id": "EVT_500290",
+        "user_id": "USR_1077",
+        "page": "home",
+        "event_time": "2026-05-09 04:28:00"
+    },
+    {
+        "event_id": "EVT_500291",
+        "user_id": "USR_1021",
+        "page": "search",
+        "event_time": "2026-01-20 16:41:00"
+    },
+    {
+        "event_id": "EVT_500292",
+        "user_id": "USR_1035",
+        "page": "search",
+        "event_time": "2026-02-08 05:10:00"
+    },
+    {
+        "event_id": "EVT_500293",
+        "user_id": "USR_1046",
+        "page": "checkout",
+        "event_time": "2026-01-31 21:14:00"
+    },
+    {
+        "event_id": "EVT_500294",
+        "user_id": "USR_1053",
+        "page": "product_details",
+        "event_time": "2026-01-30 15:43:00"
+    },
+    {
+        "event_id": "EVT_500295",
+        "user_id": "USR_1061",
+        "page": "cart",
+        "event_time": "2026-02-23 18:10:00"
+    },
+    {
+        "event_id": "EVT_500296",
+        "user_id": "USR_1082",
+        "page": "cart",
+        "event_time": "2026-01-06 07:02:00"
+    },
+    {
+        "event_id": "EVT_500297",
+        "user_id": "USR_1016",
+        "page": "checkout",
+        "event_time": "2026-06-01 05:08:00"
+    },
+    {
+        "event_id": "EVT_500298",
+        "user_id": "USR_1080",
+        "page": "checkout",
+        "event_time": "2026-01-11 18:09:00"
+    },
+    {
+        "event_id": "EVT_500299",
+        "user_id": "USR_1007",
+        "page": "search",
+        "event_time": "2026-03-08 05:33:00"
+    },
+    {
+        "event_id": "EVT_500300",
+        "user_id": "USR_1051",
+        "page": "checkout",
+        "event_time": "2026-05-25 20:01:00"
+    },
+    {
+        "event_id": "EVT_500301",
+        "user_id": "USR_1092",
+        "page": "profile",
+        "event_time": "2026-06-19 09:05:00"
+    },
+    {
+        "event_id": "EVT_500302",
+        "user_id": "USR_1027",
+        "page": "cart",
+        "event_time": "2026-06-05 15:55:00"
+    },
+    {
+        "event_id": "EVT_500303",
+        "user_id": "USR_1061",
+        "page": "search",
+        "event_time": "2026-02-26 13:38:00"
+    },
+    {
+        "event_id": "EVT_500304",
+        "user_id": "USR_1018",
+        "page": "checkout",
+        "event_time": "2026-02-16 19:42:00"
+    },
+    {
+        "event_id": "EVT_500305",
+        "user_id": "USR_1065",
+        "page": "product_details",
+        "event_time": "2026-02-12 23:43:00"
+    },
+    {
+        "event_id": "EVT_500306",
+        "user_id": "USR_1043",
+        "page": "cart",
+        "event_time": "2026-06-02 18:04:00"
+    },
+    {
+        "event_id": "EVT_500307",
+        "user_id": "USR_1029",
+        "page": "cart",
+        "event_time": "2026-04-09 04:06:00"
+    },
+    {
+        "event_id": "EVT_500308",
+        "user_id": "USR_1002",
+        "page": "search",
+        "event_time": "2026-05-14 16:43:00"
+    },
+    {
+        "event_id": "EVT_500309",
+        "user_id": "USR_1053",
+        "page": "search",
+        "event_time": "2026-06-05 03:11:00"
+    },
+    {
+        "event_id": "EVT_500310",
+        "user_id": "USR_1060",
+        "page": "checkout",
+        "event_time": "2026-06-03 01:56:00"
+    },
+    {
+        "event_id": "EVT_500311",
+        "user_id": "USR_1068",
+        "page": "checkout",
+        "event_time": "2026-01-31 02:30:00"
+    },
+    {
+        "event_id": "EVT_500312",
+        "user_id": "USR_1084",
+        "page": "search",
+        "event_time": "2026-06-04 17:52:00"
+    },
+    {
+        "event_id": "EVT_500313",
+        "user_id": "USR_1000",
+        "page": "profile",
+        "event_time": "2026-06-16 13:33:00"
+    },
+    {
+        "event_id": "EVT_500314",
+        "user_id": "USR_1053",
+        "page": "product_details",
+        "event_time": "2026-01-12 22:33:00"
+    },
+    {
+        "event_id": "EVT_500315",
+        "user_id": "USR_1054",
+        "page": "search",
+        "event_time": "2026-05-04 12:22:00"
+    },
+    {
+        "event_id": "EVT_500316",
+        "user_id": "USR_1075",
+        "page": "profile",
+        "event_time": "2026-06-28 18:06:00"
+    },
+    {
+        "event_id": "EVT_500317",
+        "user_id": "USR_1054",
+        "page": "search",
+        "event_time": "2026-03-07 15:49:00"
+    },
+    {
+        "event_id": "EVT_500318",
+        "user_id": "USR_1029",
+        "page": "home",
+        "event_time": "2026-03-14 19:56:00"
+    },
+    {
+        "event_id": "EVT_500319",
+        "user_id": "USR_1069",
+        "page": "cart",
+        "event_time": "2026-03-07 06:00:00"
+    },
+    {
+        "event_id": "EVT_500320",
+        "user_id": "USR_1090",
+        "page": "profile",
+        "event_time": "2026-01-02 18:33:00"
+    },
+    {
+        "event_id": "EVT_500321",
+        "user_id": "USR_1015",
+        "page": "checkout",
+        "event_time": "2026-01-02 12:41:00"
+    },
+    {
+        "event_id": "EVT_500322",
+        "user_id": "USR_1026",
+        "page": "profile",
+        "event_time": "2026-03-22 13:23:00"
+    },
+    {
+        "event_id": "EVT_500323",
+        "user_id": "USR_1013",
+        "page": "search",
+        "event_time": "2026-04-20 20:37:00"
+    },
+    {
+        "event_id": "EVT_500324",
+        "user_id": "USR_1032",
+        "page": "product_details",
+        "event_time": "2026-05-18 13:36:00"
+    },
+    {
+        "event_id": "EVT_500325",
+        "user_id": "USR_1046",
+        "page": "checkout",
+        "event_time": "2026-03-12 21:25:00"
+    },
+    {
+        "event_id": "EVT_500326",
+        "user_id": "USR_1096",
+        "page": "search",
+        "event_time": "2026-04-16 17:50:00"
+    },
+    {
+        "event_id": "EVT_500327",
+        "user_id": "USR_1071",
+        "page": "cart",
+        "event_time": "2026-02-15 11:35:00"
+    },
+    {
+        "event_id": "EVT_500328",
+        "user_id": "USR_1071",
+        "page": "cart",
+        "event_time": "2026-03-06 09:36:00"
+    },
+    {
+        "event_id": "EVT_500329",
+        "user_id": "USR_1044",
+        "page": "profile",
+        "event_time": "2026-04-12 23:08:00"
+    },
+    {
+        "event_id": "EVT_500330",
+        "user_id": "USR_1084",
+        "page": "home",
+        "event_time": "2026-02-28 14:50:00"
+    },
+    {
+        "event_id": "EVT_500331",
+        "user_id": "USR_1089",
+        "page": "search",
+        "event_time": "2026-01-26 06:32:00"
+    },
+    {
+        "event_id": "EVT_500332",
+        "user_id": "USR_1051",
+        "page": "product_details",
+        "event_time": "2026-05-21 19:44:00"
+    },
+    {
+        "event_id": "EVT_500333",
+        "user_id": "USR_1087",
+        "page": "profile",
+        "event_time": "2026-01-14 05:24:00"
+    },
+    {
+        "event_id": "EVT_500334",
+        "user_id": "USR_1081",
+        "page": "home",
+        "event_time": "2026-01-24 04:30:00"
+    },
+    {
+        "event_id": "EVT_500335",
+        "user_id": "USR_1076",
+        "page": "cart",
+        "event_time": "2026-01-23 02:16:00"
+    },
+    {
+        "event_id": "EVT_500336",
+        "user_id": "USR_1028",
+        "page": "product_details",
+        "event_time": "2026-01-21 19:02:00"
+    },
+    {
+        "event_id": "EVT_500337",
+        "user_id": "USR_1092",
+        "page": "cart",
+        "event_time": "2026-04-13 19:41:00"
+    },
+    {
+        "event_id": "EVT_500338",
+        "user_id": "USR_1066",
+        "page": "product_details",
+        "event_time": "2026-06-02 01:49:00"
+    },
+    {
+        "event_id": "EVT_500339",
+        "user_id": "USR_1022",
+        "page": "profile",
+        "event_time": "2026-05-07 14:00:00"
+    },
+    {
+        "event_id": "EVT_500340",
+        "user_id": "USR_1025",
+        "page": "profile",
+        "event_time": "2026-05-13 09:12:00"
+    },
+    {
+        "event_id": "EVT_500341",
+        "user_id": "USR_1004",
+        "page": "checkout",
+        "event_time": "2026-05-11 16:44:00"
+    },
+    {
+        "event_id": "EVT_500342",
+        "user_id": "USR_1029",
+        "page": "checkout",
+        "event_time": "2026-02-13 21:02:00"
+    },
+    {
+        "event_id": "EVT_500343",
+        "user_id": "USR_1046",
+        "page": "search",
+        "event_time": "2026-06-17 00:10:00"
+    },
+    {
+        "event_id": "EVT_500344",
+        "user_id": "USR_1011",
+        "page": "product_details",
+        "event_time": "2026-04-13 11:42:00"
+    },
+    {
+        "event_id": "EVT_500345",
+        "user_id": "USR_1050",
+        "page": "cart",
+        "event_time": "2026-05-31 06:33:00"
+    },
+    {
+        "event_id": "EVT_500346",
+        "user_id": "USR_1001",
+        "page": "profile",
+        "event_time": "2026-06-30 02:58:00"
+    },
+    {
+        "event_id": "EVT_500347",
+        "user_id": "USR_1011",
+        "page": "checkout",
+        "event_time": "2026-03-14 23:53:00"
+    },
+    {
+        "event_id": "EVT_500348",
+        "user_id": "USR_1071",
+        "page": "checkout",
+        "event_time": "2026-03-31 11:52:00"
+    },
+    {
+        "event_id": "EVT_500349",
+        "user_id": "USR_1035",
+        "page": "search",
+        "event_time": "2026-06-05 06:29:00"
+    },
+    {
+        "event_id": "EVT_500350",
+        "user_id": "USR_1051",
+        "page": "checkout",
+        "event_time": "2026-01-02 08:11:00"
+    },
+    {
+        "event_id": "EVT_500351",
+        "user_id": "USR_1052",
+        "page": "checkout",
+        "event_time": "2026-01-28 17:04:00"
+    },
+    {
+        "event_id": "EVT_500352",
+        "user_id": "USR_1064",
+        "page": "product_details",
+        "event_time": "2026-03-29 03:51:00"
+    },
+    {
+        "event_id": "EVT_500353",
+        "user_id": "USR_1065",
+        "page": "product_details",
+        "event_time": "2026-05-18 18:16:00"
+    },
+    {
+        "event_id": "EVT_500354",
+        "user_id": "USR_1088",
+        "page": "cart",
+        "event_time": "2026-04-07 18:30:00"
+    },
+    {
+        "event_id": "EVT_500355",
+        "user_id": "USR_1098",
+        "page": "search",
+        "event_time": "2026-03-28 14:43:00"
+    },
+    {
+        "event_id": "EVT_500356",
+        "user_id": "USR_1058",
+        "page": "checkout",
+        "event_time": "2026-01-08 15:07:00"
+    },
+    {
+        "event_id": "EVT_500357",
+        "user_id": "USR_1033",
+        "page": "home",
+        "event_time": "2026-04-08 20:50:00"
+    },
+    {
+        "event_id": "EVT_500358",
+        "user_id": "USR_1028",
+        "page": "profile",
+        "event_time": "2026-06-29 07:51:00"
+    },
+    {
+        "event_id": "EVT_500359",
+        "user_id": "USR_1040",
+        "page": "cart",
+        "event_time": "2026-04-01 16:34:00"
+    },
+    {
+        "event_id": "EVT_500360",
+        "user_id": "USR_1001",
+        "page": "profile",
+        "event_time": "2026-03-09 07:18:00"
+    },
+    {
+        "event_id": "EVT_500361",
+        "user_id": "USR_1011",
+        "page": "cart",
+        "event_time": "2026-06-22 23:52:00"
+    },
+    {
+        "event_id": "EVT_500362",
+        "user_id": "USR_1043",
+        "page": "home",
+        "event_time": "2026-05-22 05:30:00"
+    },
+    {
+        "event_id": "EVT_500363",
+        "user_id": "USR_1040",
+        "page": "product_details",
+        "event_time": "2026-02-25 18:17:00"
+    },
+    {
+        "event_id": "EVT_500364",
+        "user_id": "USR_1023",
+        "page": "profile",
+        "event_time": "2026-06-24 06:31:00"
+    },
+    {
+        "event_id": "EVT_500365",
+        "user_id": "USR_1094",
+        "page": "search",
+        "event_time": "2026-03-02 23:15:00"
+    },
+    {
+        "event_id": "EVT_500366",
+        "user_id": "USR_1033",
+        "page": "search",
+        "event_time": "2026-02-28 06:53:00"
+    },
+    {
+        "event_id": "EVT_500367",
+        "user_id": "USR_1031",
+        "page": "checkout",
+        "event_time": "2026-04-02 04:49:00"
+    },
+    {
+        "event_id": "EVT_500368",
+        "user_id": "USR_1013",
+        "page": "home",
+        "event_time": "2026-01-21 21:42:00"
+    },
+    {
+        "event_id": "EVT_500369",
+        "user_id": "USR_1063",
+        "page": "checkout",
+        "event_time": "2026-01-02 17:02:00"
+    },
+    {
+        "event_id": "EVT_500370",
+        "user_id": "USR_1061",
+        "page": "product_details",
+        "event_time": "2026-06-08 10:31:00"
+    },
+    {
+        "event_id": "EVT_500371",
+        "user_id": "USR_1073",
+        "page": "product_details",
+        "event_time": "2026-05-06 05:48:00"
+    },
+    {
+        "event_id": "EVT_500372",
+        "user_id": "USR_1065",
+        "page": "product_details",
+        "event_time": "2026-04-12 07:48:00"
+    },
+    {
+        "event_id": "EVT_500373",
+        "user_id": "USR_1073",
+        "page": "search",
+        "event_time": "2026-01-14 16:51:00"
+    },
+    {
+        "event_id": "EVT_500374",
+        "user_id": "USR_1054",
+        "page": "cart",
+        "event_time": "2026-05-19 01:32:00"
+    },
+    {
+        "event_id": "EVT_500375",
+        "user_id": "USR_1044",
+        "page": "cart",
+        "event_time": "2026-06-25 05:29:00"
+    },
+    {
+        "event_id": "EVT_500376",
+        "user_id": "USR_1015",
+        "page": "profile",
+        "event_time": "2026-05-13 14:20:00"
+    },
+    {
+        "event_id": "EVT_500377",
+        "user_id": "USR_1088",
+        "page": "home",
+        "event_time": "2026-01-04 21:13:00"
+    },
+    {
+        "event_id": "EVT_500378",
+        "user_id": "USR_1048",
+        "page": "checkout",
+        "event_time": "2026-01-26 10:23:00"
+    },
+    {
+        "event_id": "EVT_500379",
+        "user_id": "USR_1078",
+        "page": "product_details",
+        "event_time": "2026-02-17 17:16:00"
+    },
+    {
+        "event_id": "EVT_500380",
+        "user_id": "USR_1030",
+        "page": "product_details",
+        "event_time": "2026-05-01 19:21:00"
+    },
+    {
+        "event_id": "EVT_500381",
+        "user_id": "USR_1046",
+        "page": "search",
+        "event_time": "2026-05-08 13:13:00"
+    },
+    {
+        "event_id": "EVT_500382",
+        "user_id": "USR_1053",
+        "page": "profile",
+        "event_time": "2026-04-06 11:54:00"
+    },
+    {
+        "event_id": "EVT_500383",
+        "user_id": "USR_1051",
+        "page": "product_details",
+        "event_time": "2026-04-26 05:36:00"
+    },
+    {
+        "event_id": "EVT_500384",
+        "user_id": "USR_1016",
+        "page": "checkout",
+        "event_time": "2026-06-25 07:52:00"
+    },
+    {
+        "event_id": "EVT_500385",
+        "user_id": "USR_1012",
+        "page": "profile",
+        "event_time": "2026-03-11 07:35:00"
+    },
+    {
+        "event_id": "EVT_500386",
+        "user_id": "USR_1055",
+        "page": "cart",
+        "event_time": "2026-02-20 04:51:00"
+    },
+    {
+        "event_id": "EVT_500387",
+        "user_id": "USR_1094",
+        "page": "search",
+        "event_time": "2026-05-02 00:11:00"
+    },
+    {
+        "event_id": "EVT_500388",
+        "user_id": "USR_1053",
+        "page": "cart",
+        "event_time": "2026-02-04 20:33:00"
+    },
+    {
+        "event_id": "EVT_500389",
+        "user_id": "USR_1068",
+        "page": "profile",
+        "event_time": "2026-03-22 15:19:00"
+    },
+    {
+        "event_id": "EVT_500390",
+        "user_id": "USR_1032",
+        "page": "checkout",
+        "event_time": "2026-05-26 01:25:00"
+    },
+    {
+        "event_id": "EVT_500391",
+        "user_id": "USR_1012",
+        "page": "profile",
+        "event_time": "2026-02-11 01:13:00"
+    },
+    {
+        "event_id": "EVT_500392",
+        "user_id": "USR_1032",
+        "page": "cart",
+        "event_time": "2026-06-11 03:28:00"
+    },
+    {
+        "event_id": "EVT_500393",
+        "user_id": "USR_1095",
+        "page": "product_details",
+        "event_time": "2026-03-08 11:23:00"
+    },
+    {
+        "event_id": "EVT_500394",
+        "user_id": "USR_1071",
+        "page": "checkout",
+        "event_time": "2026-03-07 11:01:00"
+    },
+    {
+        "event_id": "EVT_500395",
+        "user_id": "USR_1052",
+        "page": "home",
+        "event_time": "2026-03-31 21:38:00"
+    },
+    {
+        "event_id": "EVT_500396",
+        "user_id": "USR_1025",
+        "page": "checkout",
+        "event_time": "2026-05-28 20:41:00"
+    },
+    {
+        "event_id": "EVT_500397",
+        "user_id": "USR_1068",
+        "page": "search",
+        "event_time": "2026-03-14 11:20:00"
+    },
+    {
+        "event_id": "EVT_500398",
+        "user_id": "USR_1086",
+        "page": "checkout",
+        "event_time": "2026-05-05 23:28:00"
+    },
+    {
+        "event_id": "EVT_500399",
+        "user_id": "USR_1010",
+        "page": "cart",
+        "event_time": "2026-06-07 09:29:00"
+    },
+    {
+        "event_id": "EVT_500400",
+        "user_id": "USR_1080",
+        "page": "search",
+        "event_time": "2026-02-12 20:51:00"
+    },
+    {
+        "event_id": "EVT_500401",
+        "user_id": "USR_1043",
+        "page": "cart",
+        "event_time": "2026-06-11 19:36:00"
+    },
+    {
+        "event_id": "EVT_500402",
+        "user_id": "USR_1051",
+        "page": "home",
+        "event_time": "2026-01-21 05:21:00"
+    },
+    {
+        "event_id": "EVT_500403",
+        "user_id": "USR_1029",
+        "page": "product_details",
+        "event_time": "2026-03-23 20:18:00"
+    },
+    {
+        "event_id": "EVT_500404",
+        "user_id": "USR_1090",
+        "page": "product_details",
+        "event_time": "2026-06-04 20:25:00"
+    },
+    {
+        "event_id": "EVT_500405",
+        "user_id": "USR_1034",
+        "page": "cart",
+        "event_time": "2026-04-03 23:37:00"
+    },
+    {
+        "event_id": "EVT_500406",
+        "user_id": "USR_1066",
+        "page": "cart",
+        "event_time": "2026-04-16 05:11:00"
+    },
+    {
+        "event_id": "EVT_500407",
+        "user_id": "USR_1002",
+        "page": "search",
+        "event_time": "2026-03-02 21:16:00"
+    },
+    {
+        "event_id": "EVT_500408",
+        "user_id": "USR_1095",
+        "page": "profile",
+        "event_time": "2026-01-21 06:10:00"
+    },
+    {
+        "event_id": "EVT_500409",
+        "user_id": "USR_1050",
+        "page": "home",
+        "event_time": "2026-01-25 02:59:00"
+    },
+    {
+        "event_id": "EVT_500410",
+        "user_id": "USR_1060",
+        "page": "checkout",
+        "event_time": "2026-01-14 00:49:00"
+    },
+    {
+        "event_id": "EVT_500411",
+        "user_id": "USR_1050",
+        "page": "checkout",
+        "event_time": "2026-01-22 03:16:00"
+    },
+    {
+        "event_id": "EVT_500412",
+        "user_id": "USR_1079",
+        "page": "search",
+        "event_time": "2026-01-22 20:59:00"
+    },
+    {
+        "event_id": "EVT_500413",
+        "user_id": "USR_1049",
+        "page": "product_details",
+        "event_time": "2026-02-28 07:47:00"
+    },
+    {
+        "event_id": "EVT_500414",
+        "user_id": "USR_1036",
+        "page": "cart",
+        "event_time": "2026-06-10 04:08:00"
+    },
+    {
+        "event_id": "EVT_500415",
+        "user_id": "USR_1067",
+        "page": "search",
+        "event_time": "2026-01-08 01:42:00"
+    },
+    {
+        "event_id": "EVT_500416",
+        "user_id": "USR_1045",
+        "page": "product_details",
+        "event_time": "2026-05-02 14:55:00"
+    },
+    {
+        "event_id": "EVT_500417",
+        "user_id": "USR_1069",
+        "page": "product_details",
+        "event_time": "2026-05-21 14:08:00"
+    },
+    {
+        "event_id": "EVT_500418",
+        "user_id": "USR_1089",
+        "page": "checkout",
+        "event_time": "2026-02-15 18:38:00"
+    },
+    {
+        "event_id": "EVT_500419",
+        "user_id": "USR_1058",
+        "page": "profile",
+        "event_time": "2026-06-12 18:27:00"
+    },
+    {
+        "event_id": "EVT_500420",
+        "user_id": "USR_1067",
+        "page": "profile",
+        "event_time": "2026-06-13 17:19:00"
+    },
+    {
+        "event_id": "EVT_500421",
+        "user_id": "USR_1044",
+        "page": "cart",
+        "event_time": "2026-05-19 07:51:00"
+    },
+    {
+        "event_id": "EVT_500422",
+        "user_id": "USR_1011",
+        "page": "cart",
+        "event_time": "2026-03-20 11:26:00"
+    },
+    {
+        "event_id": "EVT_500423",
+        "user_id": "USR_1033",
+        "page": "search",
+        "event_time": "2026-03-19 00:00:00"
+    },
+    {
+        "event_id": "EVT_500424",
+        "user_id": "USR_1066",
+        "page": "search",
+        "event_time": "2026-03-30 09:30:00"
+    },
+    {
+        "event_id": "EVT_500425",
+        "user_id": "USR_1068",
+        "page": "home",
+        "event_time": "2026-06-26 15:48:00"
+    },
+    {
+        "event_id": "EVT_500426",
+        "user_id": "USR_1061",
+        "page": "product_details",
+        "event_time": "2026-01-03 13:51:00"
+    },
+    {
+        "event_id": "EVT_500427",
+        "user_id": "USR_1037",
+        "page": "checkout",
+        "event_time": "2026-03-01 00:35:00"
+    },
+    {
+        "event_id": "EVT_500428",
+        "user_id": "USR_1047",
+        "page": "search",
+        "event_time": "2026-04-16 17:27:00"
+    },
+    {
+        "event_id": "EVT_500429",
+        "user_id": "USR_1050",
+        "page": "search",
+        "event_time": "2026-02-11 22:47:00"
+    },
+    {
+        "event_id": "EVT_500430",
+        "user_id": "USR_1082",
+        "page": "cart",
+        "event_time": "2026-04-07 07:16:00"
+    },
+    {
+        "event_id": "EVT_500431",
+        "user_id": "USR_1010",
+        "page": "cart",
+        "event_time": "2026-06-10 07:33:00"
+    },
+    {
+        "event_id": "EVT_500432",
+        "user_id": "USR_1097",
+        "page": "checkout",
+        "event_time": "2026-06-27 21:17:00"
+    },
+    {
+        "event_id": "EVT_500433",
+        "user_id": "USR_1036",
+        "page": "profile",
+        "event_time": "2026-05-17 08:26:00"
+    },
+    {
+        "event_id": "EVT_500434",
+        "user_id": "USR_1024",
+        "page": "home",
+        "event_time": "2026-02-16 04:18:00"
+    },
+    {
+        "event_id": "EVT_500435",
+        "user_id": "USR_1014",
+        "page": "profile",
+        "event_time": "2026-04-27 19:28:00"
+    },
+    {
+        "event_id": "EVT_500436",
+        "user_id": "USR_1034",
+        "page": "profile",
+        "event_time": "2026-06-09 15:12:00"
+    },
+    {
+        "event_id": "EVT_500437",
+        "user_id": "USR_1041",
+        "page": "home",
+        "event_time": "2026-02-08 01:34:00"
+    },
+    {
+        "event_id": "EVT_500438",
+        "user_id": "USR_1002",
+        "page": "search",
+        "event_time": "2026-01-27 09:17:00"
+    },
+    {
+        "event_id": "EVT_500439",
+        "user_id": "USR_1016",
+        "page": "profile",
+        "event_time": "2026-04-23 23:00:00"
+    },
+    {
+        "event_id": "EVT_500440",
+        "user_id": "USR_1029",
+        "page": "home",
+        "event_time": "2026-02-08 00:31:00"
+    },
+    {
+        "event_id": "EVT_500441",
+        "user_id": "USR_1027",
+        "page": "product_details",
+        "event_time": "2026-04-18 09:50:00"
+    },
+    {
+        "event_id": "EVT_500442",
+        "user_id": "USR_1063",
+        "page": "product_details",
+        "event_time": "2026-04-29 22:50:00"
+    },
+    {
+        "event_id": "EVT_500443",
+        "user_id": "USR_1004",
+        "page": "product_details",
+        "event_time": "2026-01-21 04:03:00"
+    },
+    {
+        "event_id": "EVT_500444",
+        "user_id": "USR_1034",
+        "page": "cart",
+        "event_time": "2026-01-19 17:30:00"
+    },
+    {
+        "event_id": "EVT_500445",
+        "user_id": "USR_1023",
+        "page": "search",
+        "event_time": "2026-03-06 12:53:00"
+    },
+    {
+        "event_id": "EVT_500446",
+        "user_id": "USR_1001",
+        "page": "home",
+        "event_time": "2026-03-05 12:49:00"
+    },
+    {
+        "event_id": "EVT_500447",
+        "user_id": "USR_1056",
+        "page": "search",
+        "event_time": "2026-01-09 06:29:00"
+    },
+    {
+        "event_id": "EVT_500448",
+        "user_id": "USR_1094",
+        "page": "home",
+        "event_time": "2026-05-14 21:13:00"
+    },
+    {
+        "event_id": "EVT_500449",
+        "user_id": "USR_1060",
+        "page": "cart",
+        "event_time": "2026-06-24 09:59:00"
+    },
+    {
+        "event_id": "EVT_500450",
+        "user_id": "USR_1041",
+        "page": "search",
+        "event_time": "2026-06-11 23:02:00"
+    },
+    {
+        "event_id": "EVT_500451",
+        "user_id": "USR_1095",
+        "page": "checkout",
+        "event_time": "2026-05-14 03:16:00"
+    },
+    {
+        "event_id": "EVT_500452",
+        "user_id": "USR_1061",
+        "page": "profile",
+        "event_time": "2026-03-18 06:23:00"
+    },
+    {
+        "event_id": "EVT_500453",
+        "user_id": "USR_1006",
+        "page": "profile",
+        "event_time": "2026-02-25 03:15:00"
+    },
+    {
+        "event_id": "EVT_500454",
+        "user_id": "USR_1081",
+        "page": "cart",
+        "event_time": "2026-03-25 00:10:00"
+    },
+    {
+        "event_id": "EVT_500455",
+        "user_id": "USR_1035",
+        "page": "checkout",
+        "event_time": "2026-01-31 12:50:00"
+    },
+    {
+        "event_id": "EVT_500456",
+        "user_id": "USR_1031",
+        "page": "home",
+        "event_time": "2026-01-11 18:50:00"
+    },
+    {
+        "event_id": "EVT_500457",
+        "user_id": "USR_1088",
+        "page": "cart",
+        "event_time": "2026-06-26 19:09:00"
+    },
+    {
+        "event_id": "EVT_500458",
+        "user_id": "USR_1047",
+        "page": "home",
+        "event_time": "2026-03-05 05:31:00"
+    },
+    {
+        "event_id": "EVT_500459",
+        "user_id": "USR_1011",
+        "page": "profile",
+        "event_time": "2026-06-08 10:59:00"
+    },
+    {
+        "event_id": "EVT_500460",
+        "user_id": "USR_1097",
+        "page": "profile",
+        "event_time": "2026-01-16 01:22:00"
+    },
+    {
+        "event_id": "EVT_500461",
+        "user_id": "USR_1082",
+        "page": "search",
+        "event_time": "2026-06-29 17:50:00"
+    },
+    {
+        "event_id": "EVT_500462",
+        "user_id": "USR_1013",
+        "page": "search",
+        "event_time": "2026-05-05 07:20:00"
+    },
+    {
+        "event_id": "EVT_500463",
+        "user_id": "USR_1071",
+        "page": "profile",
+        "event_time": "2026-03-30 14:46:00"
+    },
+    {
+        "event_id": "EVT_500464",
+        "user_id": "USR_1024",
+        "page": "home",
+        "event_time": "2026-06-26 12:22:00"
+    },
+    {
+        "event_id": "EVT_500465",
+        "user_id": "USR_1092",
+        "page": "search",
+        "event_time": "2026-03-06 01:31:00"
+    },
+    {
+        "event_id": "EVT_500466",
+        "user_id": "USR_1090",
+        "page": "cart",
+        "event_time": "2026-05-24 09:34:00"
+    },
+    {
+        "event_id": "EVT_500467",
+        "user_id": "USR_1089",
+        "page": "cart",
+        "event_time": "2026-02-18 18:11:00"
+    },
+    {
+        "event_id": "EVT_500468",
+        "user_id": "USR_1069",
+        "page": "product_details",
+        "event_time": "2026-03-24 23:29:00"
+    },
+    {
+        "event_id": "EVT_500469",
+        "user_id": "USR_1035",
+        "page": "checkout",
+        "event_time": "2026-05-22 05:04:00"
+    },
+    {
+        "event_id": "EVT_500470",
+        "user_id": "USR_1067",
+        "page": "search",
+        "event_time": "2026-04-26 09:52:00"
+    },
+    {
+        "event_id": "EVT_500471",
+        "user_id": "USR_1033",
+        "page": "checkout",
+        "event_time": "2026-04-04 14:00:00"
+    },
+    {
+        "event_id": "EVT_500472",
+        "user_id": "USR_1099",
+        "page": "profile",
+        "event_time": "2026-05-10 12:46:00"
+    },
+    {
+        "event_id": "EVT_500473",
+        "user_id": "USR_1023",
+        "page": "home",
+        "event_time": "2026-06-08 11:49:00"
+    },
+    {
+        "event_id": "EVT_500474",
+        "user_id": "USR_1079",
+        "page": "search",
+        "event_time": "2026-03-24 23:04:00"
+    },
+    {
+        "event_id": "EVT_500475",
+        "user_id": "USR_1084",
+        "page": "checkout",
+        "event_time": "2026-04-10 06:33:00"
+    },
+    {
+        "event_id": "EVT_500476",
+        "user_id": "USR_1087",
+        "page": "cart",
+        "event_time": "2026-05-22 04:39:00"
+    },
+    {
+        "event_id": "EVT_500477",
+        "user_id": "USR_1036",
+        "page": "product_details",
+        "event_time": "2026-04-15 20:20:00"
+    },
+    {
+        "event_id": "EVT_500478",
+        "user_id": "USR_1014",
+        "page": "home",
+        "event_time": "2026-05-14 21:04:00"
+    },
+    {
+        "event_id": "EVT_500479",
+        "user_id": "USR_1005",
+        "page": "search",
+        "event_time": "2026-02-15 01:12:00"
+    },
+    {
+        "event_id": "EVT_500480",
+        "user_id": "USR_1013",
+        "page": "cart",
+        "event_time": "2026-02-19 03:02:00"
+    },
+    {
+        "event_id": "EVT_500481",
+        "user_id": "USR_1073",
+        "page": "profile",
+        "event_time": "2026-04-10 21:31:00"
+    },
+    {
+        "event_id": "EVT_500482",
+        "user_id": "USR_1067",
+        "page": "checkout",
+        "event_time": "2026-06-29 18:16:00"
+    },
+    {
+        "event_id": "EVT_500483",
+        "user_id": "USR_1006",
+        "page": "product_details",
+        "event_time": "2026-02-26 19:45:00"
+    },
+    {
+        "event_id": "EVT_500484",
+        "user_id": "USR_1009",
+        "page": "home",
+        "event_time": "2026-02-23 20:31:00"
+    },
+    {
+        "event_id": "EVT_500485",
+        "user_id": "USR_1010",
+        "page": "cart",
+        "event_time": "2026-06-13 01:23:00"
+    },
+    {
+        "event_id": "EVT_500486",
+        "user_id": "USR_1071",
+        "page": "profile",
+        "event_time": "2026-04-17 11:50:00"
+    },
+    {
+        "event_id": "EVT_500487",
+        "user_id": "USR_1090",
+        "page": "home",
+        "event_time": "2026-06-07 08:33:00"
+    },
+    {
+        "event_id": "EVT_500488",
+        "user_id": "USR_1005",
+        "page": "profile",
+        "event_time": "2026-01-19 09:04:00"
+    },
+    {
+        "event_id": "EVT_500489",
+        "user_id": "USR_1027",
+        "page": "checkout",
+        "event_time": "2026-01-25 03:46:00"
+    },
+    {
+        "event_id": "EVT_500490",
+        "user_id": "USR_1029",
+        "page": "checkout",
+        "event_time": "2026-04-09 06:12:00"
+    },
+    {
+        "event_id": "EVT_500491",
+        "user_id": "USR_1067",
+        "page": "profile",
+        "event_time": "2026-03-05 18:40:00"
+    },
+    {
+        "event_id": "EVT_500492",
+        "user_id": "USR_1022",
+        "page": "checkout",
+        "event_time": "2026-05-23 13:47:00"
+    },
+    {
+        "event_id": "EVT_500493",
+        "user_id": "USR_1013",
+        "page": "profile",
+        "event_time": "2026-05-28 11:43:00"
+    },
+    {
+        "event_id": "EVT_500494",
+        "user_id": "USR_1058",
+        "page": "profile",
+        "event_time": "2026-06-20 13:56:00"
+    },
+    {
+        "event_id": "EVT_500495",
+        "user_id": "USR_1013",
+        "page": "search",
+        "event_time": "2026-02-16 17:25:00"
+    },
+    {
+        "event_id": "EVT_500496",
+        "user_id": "USR_1064",
+        "page": "product_details",
+        "event_time": "2026-06-18 05:34:00"
+    },
+    {
+        "event_id": "EVT_500497",
+        "user_id": "USR_1076",
+        "page": "cart",
+        "event_time": "2026-04-01 10:35:00"
+    },
+    {
+        "event_id": "EVT_500498",
+        "user_id": "USR_1041",
+        "page": "product_details",
+        "event_time": "2026-04-16 20:27:00"
+    },
+    {
+        "event_id": "EVT_500499",
+        "user_id": "USR_1092",
+        "page": "product_details",
+        "event_time": "2026-06-05 07:36:00"
+    },
+    {
+        "event_id": "EVT_500500",
+        "user_id": "USR_1069",
+        "page": "search",
+        "event_time": "2026-04-07 17:59:00"
+    },
+    {
+        "event_id": "EVT_500501",
+        "user_id": "USR_1095",
+        "page": "product_details",
+        "event_time": "2026-04-03 14:28:00"
+    },
+    {
+        "event_id": "EVT_500502",
+        "user_id": "USR_1050",
+        "page": "home",
+        "event_time": "2026-01-09 09:38:00"
+    },
+    {
+        "event_id": "EVT_500503",
+        "user_id": "USR_1002",
+        "page": "checkout",
+        "event_time": "2026-02-04 09:00:00"
+    },
+    {
+        "event_id": "EVT_500504",
+        "user_id": "USR_1038",
+        "page": "search",
+        "event_time": "2026-02-24 10:01:00"
+    },
+    {
+        "event_id": "EVT_500505",
+        "user_id": "USR_1098",
+        "page": "profile",
+        "event_time": "2026-03-12 17:32:00"
+    },
+    {
+        "event_id": "EVT_500506",
+        "user_id": "USR_1071",
+        "page": "checkout",
+        "event_time": "2026-05-27 04:06:00"
+    },
+    {
+        "event_id": "EVT_500507",
+        "user_id": "USR_1004",
+        "page": "cart",
+        "event_time": "2026-04-02 04:08:00"
+    },
+    {
+        "event_id": "EVT_500508",
+        "user_id": "USR_1033",
+        "page": "product_details",
+        "event_time": "2026-05-30 07:14:00"
+    },
+    {
+        "event_id": "EVT_500509",
+        "user_id": "USR_1032",
+        "page": "product_details",
+        "event_time": "2026-01-24 18:25:00"
+    },
+    {
+        "event_id": "EVT_500510",
+        "user_id": "USR_1072",
+        "page": "search",
+        "event_time": "2026-01-20 23:20:00"
+    },
+    {
+        "event_id": "EVT_500511",
+        "user_id": "USR_1061",
+        "page": "search",
+        "event_time": "2026-05-05 22:44:00"
+    },
+    {
+        "event_id": "EVT_500512",
+        "user_id": "USR_1073",
+        "page": "home",
+        "event_time": "2026-06-02 20:19:00"
+    },
+    {
+        "event_id": "EVT_500513",
+        "user_id": "USR_1004",
+        "page": "profile",
+        "event_time": "2026-05-28 12:05:00"
+    },
+    {
+        "event_id": "EVT_500514",
+        "user_id": "USR_1099",
+        "page": "home",
+        "event_time": "2026-03-27 11:56:00"
+    },
+    {
+        "event_id": "EVT_500515",
+        "user_id": "USR_1055",
+        "page": "cart",
+        "event_time": "2026-01-31 07:47:00"
+    },
+    {
+        "event_id": "EVT_500516",
+        "user_id": "USR_1083",
+        "page": "checkout",
+        "event_time": "2026-01-03 20:49:00"
+    },
+    {
+        "event_id": "EVT_500517",
+        "user_id": "USR_1080",
+        "page": "cart",
+        "event_time": "2026-01-14 09:33:00"
+    },
+    {
+        "event_id": "EVT_500518",
+        "user_id": "USR_1005",
+        "page": "product_details",
+        "event_time": "2026-05-19 18:09:00"
+    },
+    {
+        "event_id": "EVT_500519",
+        "user_id": "USR_1041",
+        "page": "checkout",
+        "event_time": "2026-06-28 07:09:00"
+    },
+    {
+        "event_id": "EVT_500520",
+        "user_id": "USR_1006",
+        "page": "profile",
+        "event_time": "2026-04-11 14:48:00"
+    },
+    {
+        "event_id": "EVT_500521",
+        "user_id": "USR_1076",
+        "page": "checkout",
+        "event_time": "2026-05-10 02:14:00"
+    },
+    {
+        "event_id": "EVT_500522",
+        "user_id": "USR_1055",
+        "page": "product_details",
+        "event_time": "2026-04-11 04:08:00"
+    },
+    {
+        "event_id": "EVT_500523",
+        "user_id": "USR_1043",
+        "page": "home",
+        "event_time": "2026-05-02 18:47:00"
+    },
+    {
+        "event_id": "EVT_500524",
+        "user_id": "USR_1006",
+        "page": "checkout",
+        "event_time": "2026-04-13 08:05:00"
+    },
+    {
+        "event_id": "EVT_500525",
+        "user_id": "USR_1051",
+        "page": "checkout",
+        "event_time": "2026-04-22 22:08:00"
+    },
+    {
+        "event_id": "EVT_500526",
+        "user_id": "USR_1097",
+        "page": "search",
+        "event_time": "2026-05-04 17:12:00"
+    },
+    {
+        "event_id": "EVT_500527",
+        "user_id": "USR_1062",
+        "page": "cart",
+        "event_time": "2026-06-16 18:12:00"
+    },
+    {
+        "event_id": "EVT_500528",
+        "user_id": "USR_1071",
+        "page": "checkout",
+        "event_time": "2026-05-15 07:15:00"
+    },
+    {
+        "event_id": "EVT_500529",
+        "user_id": "USR_1009",
+        "page": "product_details",
+        "event_time": "2026-04-21 10:43:00"
+    },
+    {
+        "event_id": "EVT_500530",
+        "user_id": "USR_1073",
+        "page": "home",
+        "event_time": "2026-01-29 21:26:00"
+    },
+    {
+        "event_id": "EVT_500531",
+        "user_id": "USR_1054",
+        "page": "product_details",
+        "event_time": "2026-03-31 06:20:00"
+    },
+    {
+        "event_id": "EVT_500532",
+        "user_id": "USR_1044",
+        "page": "checkout",
+        "event_time": "2026-06-17 00:49:00"
+    },
+    {
+        "event_id": "EVT_500533",
+        "user_id": "USR_1039",
+        "page": "search",
+        "event_time": "2026-03-31 19:52:00"
+    },
+    {
+        "event_id": "EVT_500534",
+        "user_id": "USR_1056",
+        "page": "checkout",
+        "event_time": "2026-02-07 14:02:00"
+    },
+    {
+        "event_id": "EVT_500535",
+        "user_id": "USR_1029",
+        "page": "search",
+        "event_time": "2026-06-25 11:09:00"
+    },
+    {
+        "event_id": "EVT_500536",
+        "user_id": "USR_1096",
+        "page": "profile",
+        "event_time": "2026-01-22 03:47:00"
+    },
+    {
+        "event_id": "EVT_500537",
+        "user_id": "USR_1006",
+        "page": "search",
+        "event_time": "2026-06-08 04:55:00"
+    },
+    {
+        "event_id": "EVT_500538",
+        "user_id": "USR_1036",
+        "page": "home",
+        "event_time": "2026-03-29 22:51:00"
+    },
+    {
+        "event_id": "EVT_500539",
+        "user_id": "USR_1014",
+        "page": "product_details",
+        "event_time": "2026-04-26 15:01:00"
+    },
+    {
+        "event_id": "EVT_500540",
+        "user_id": "USR_1042",
+        "page": "search",
+        "event_time": "2026-05-18 06:13:00"
+    },
+    {
+        "event_id": "EVT_500541",
+        "user_id": "USR_1069",
+        "page": "checkout",
+        "event_time": "2026-03-08 17:30:00"
+    },
+    {
+        "event_id": "EVT_500542",
+        "user_id": "USR_1079",
+        "page": "profile",
+        "event_time": "2026-02-06 22:44:00"
+    },
+    {
+        "event_id": "EVT_500543",
+        "user_id": "USR_1085",
+        "page": "home",
+        "event_time": "2026-04-07 18:57:00"
+    },
+    {
+        "event_id": "EVT_500544",
+        "user_id": "USR_1084",
+        "page": "checkout",
+        "event_time": "2026-01-12 08:10:00"
+    },
+    {
+        "event_id": "EVT_500545",
+        "user_id": "USR_1007",
+        "page": "product_details",
+        "event_time": "2026-02-21 22:39:00"
+    },
+    {
+        "event_id": "EVT_500546",
+        "user_id": "USR_1034",
+        "page": "home",
+        "event_time": "2026-04-30 20:00:00"
+    },
+    {
+        "event_id": "EVT_500547",
+        "user_id": "USR_1008",
+        "page": "cart",
+        "event_time": "2026-06-19 08:42:00"
+    },
+    {
+        "event_id": "EVT_500548",
+        "user_id": "USR_1084",
+        "page": "product_details",
+        "event_time": "2026-01-28 00:18:00"
+    },
+    {
+        "event_id": "EVT_500549",
+        "user_id": "USR_1083",
+        "page": "cart",
+        "event_time": "2026-03-01 12:32:00"
+    },
+    {
+        "event_id": "EVT_500550",
+        "user_id": "USR_1090",
+        "page": "home",
+        "event_time": "2026-03-22 15:55:00"
+    },
+    {
+        "event_id": "EVT_500551",
+        "user_id": "USR_1076",
+        "page": "checkout",
+        "event_time": "2026-01-23 05:12:00"
+    },
+    {
+        "event_id": "EVT_500552",
+        "user_id": "USR_1064",
+        "page": "cart",
+        "event_time": "2026-05-24 22:01:00"
+    },
+    {
+        "event_id": "EVT_500553",
+        "user_id": "USR_1005",
+        "page": "search",
+        "event_time": "2026-05-16 09:21:00"
+    },
+    {
+        "event_id": "EVT_500554",
+        "user_id": "USR_1062",
+        "page": "cart",
+        "event_time": "2026-02-10 00:22:00"
+    },
+    {
+        "event_id": "EVT_500555",
+        "user_id": "USR_1087",
+        "page": "product_details",
+        "event_time": "2026-04-01 20:19:00"
+    },
+    {
+        "event_id": "EVT_500556",
+        "user_id": "USR_1030",
+        "page": "checkout",
+        "event_time": "2026-03-12 01:40:00"
+    },
+    {
+        "event_id": "EVT_500557",
+        "user_id": "USR_1032",
+        "page": "cart",
+        "event_time": "2026-01-08 17:17:00"
+    },
+    {
+        "event_id": "EVT_500558",
+        "user_id": "USR_1028",
+        "page": "search",
+        "event_time": "2026-03-29 12:42:00"
+    },
+    {
+        "event_id": "EVT_500559",
+        "user_id": "USR_1017",
+        "page": "home",
+        "event_time": "2026-04-08 16:43:00"
+    },
+    {
+        "event_id": "EVT_500560",
+        "user_id": "USR_1078",
+        "page": "profile",
+        "event_time": "2026-06-25 07:26:00"
+    },
+    {
+        "event_id": "EVT_500561",
+        "user_id": "USR_1030",
+        "page": "checkout",
+        "event_time": "2026-02-09 13:19:00"
+    },
+    {
+        "event_id": "EVT_500562",
+        "user_id": "USR_1077",
+        "page": "product_details",
+        "event_time": "2026-04-25 17:08:00"
+    },
+    {
+        "event_id": "EVT_500563",
+        "user_id": "USR_1026",
+        "page": "profile",
+        "event_time": "2026-02-05 18:34:00"
+    },
+    {
+        "event_id": "EVT_500564",
+        "user_id": "USR_1087",
+        "page": "search",
+        "event_time": "2026-02-05 09:44:00"
+    },
+    {
+        "event_id": "EVT_500565",
+        "user_id": "USR_1090",
+        "page": "checkout",
+        "event_time": "2026-02-04 13:58:00"
+    },
+    {
+        "event_id": "EVT_500566",
+        "user_id": "USR_1098",
+        "page": "search",
+        "event_time": "2026-06-17 18:58:00"
+    },
+    {
+        "event_id": "EVT_500567",
+        "user_id": "USR_1020",
+        "page": "product_details",
+        "event_time": "2026-01-18 17:34:00"
+    },
+    {
+        "event_id": "EVT_500568",
+        "user_id": "USR_1092",
+        "page": "home",
+        "event_time": "2026-02-17 10:53:00"
+    },
+    {
+        "event_id": "EVT_500569",
+        "user_id": "USR_1018",
+        "page": "profile",
+        "event_time": "2026-01-08 10:56:00"
+    },
+    {
+        "event_id": "EVT_500570",
+        "user_id": "USR_1052",
+        "page": "cart",
+        "event_time": "2026-03-19 14:47:00"
+    },
+    {
+        "event_id": "EVT_500571",
+        "user_id": "USR_1081",
+        "page": "profile",
+        "event_time": "2026-03-12 04:49:00"
+    },
+    {
+        "event_id": "EVT_500572",
+        "user_id": "USR_1024",
+        "page": "home",
+        "event_time": "2026-02-03 05:01:00"
+    },
+    {
+        "event_id": "EVT_500573",
+        "user_id": "USR_1097",
+        "page": "checkout",
+        "event_time": "2026-06-07 08:38:00"
+    },
+    {
+        "event_id": "EVT_500574",
+        "user_id": "USR_1072",
+        "page": "checkout",
+        "event_time": "2026-03-01 19:14:00"
+    },
+    {
+        "event_id": "EVT_500575",
+        "user_id": "USR_1029",
+        "page": "profile",
+        "event_time": "2026-01-07 11:05:00"
+    },
+    {
+        "event_id": "EVT_500576",
+        "user_id": "USR_1088",
+        "page": "cart",
+        "event_time": "2026-02-04 16:54:00"
+    },
+    {
+        "event_id": "EVT_500577",
+        "user_id": "USR_1077",
+        "page": "cart",
+        "event_time": "2026-06-16 11:11:00"
+    },
+    {
+        "event_id": "EVT_500578",
+        "user_id": "USR_1049",
+        "page": "cart",
+        "event_time": "2026-05-02 04:10:00"
+    },
+    {
+        "event_id": "EVT_500579",
+        "user_id": "USR_1024",
+        "page": "search",
+        "event_time": "2026-01-09 13:48:00"
+    },
+    {
+        "event_id": "EVT_500580",
+        "user_id": "USR_1001",
+        "page": "product_details",
+        "event_time": "2026-04-16 07:47:00"
+    },
+    {
+        "event_id": "EVT_500581",
+        "user_id": "USR_1085",
+        "page": "search",
+        "event_time": "2026-02-22 02:11:00"
+    },
+    {
+        "event_id": "EVT_500582",
+        "user_id": "USR_1056",
+        "page": "checkout",
+        "event_time": "2026-05-06 22:20:00"
+    },
+    {
+        "event_id": "EVT_500583",
+        "user_id": "USR_1058",
+        "page": "search",
+        "event_time": "2026-04-20 12:49:00"
+    },
+    {
+        "event_id": "EVT_500584",
+        "user_id": "USR_1005",
+        "page": "checkout",
+        "event_time": "2026-04-08 23:20:00"
+    },
+    {
+        "event_id": "EVT_500585",
+        "user_id": "USR_1050",
+        "page": "checkout",
+        "event_time": "2026-05-27 19:34:00"
+    },
+    {
+        "event_id": "EVT_500586",
+        "user_id": "USR_1067",
+        "page": "profile",
+        "event_time": "2026-06-30 01:33:00"
+    },
+    {
+        "event_id": "EVT_500587",
+        "user_id": "USR_1013",
+        "page": "cart",
+        "event_time": "2026-04-27 01:56:00"
+    },
+    {
+        "event_id": "EVT_500588",
+        "user_id": "USR_1031",
+        "page": "checkout",
+        "event_time": "2026-05-18 12:47:00"
+    },
+    {
+        "event_id": "EVT_500589",
+        "user_id": "USR_1005",
+        "page": "checkout",
+        "event_time": "2026-04-10 16:48:00"
+    },
+    {
+        "event_id": "EVT_500590",
+        "user_id": "USR_1080",
+        "page": "home",
+        "event_time": "2026-02-18 09:28:00"
+    },
+    {
+        "event_id": "EVT_500591",
+        "user_id": "USR_1050",
+        "page": "product_details",
+        "event_time": "2026-03-15 14:10:00"
+    },
+    {
+        "event_id": "EVT_500592",
+        "user_id": "USR_1054",
+        "page": "product_details",
+        "event_time": "2026-06-06 01:44:00"
+    },
+    {
+        "event_id": "EVT_500593",
+        "user_id": "USR_1066",
+        "page": "search",
+        "event_time": "2026-04-29 20:28:00"
+    },
+    {
+        "event_id": "EVT_500594",
+        "user_id": "USR_1011",
+        "page": "profile",
+        "event_time": "2026-05-09 03:11:00"
+    },
+    {
+        "event_id": "EVT_500595",
+        "user_id": "USR_1099",
+        "page": "checkout",
+        "event_time": "2026-06-28 17:08:00"
+    },
+    {
+        "event_id": "EVT_500596",
+        "user_id": "USR_1050",
+        "page": "cart",
+        "event_time": "2026-03-24 14:01:00"
+    },
+    {
+        "event_id": "EVT_500597",
+        "user_id": "USR_1022",
+        "page": "cart",
+        "event_time": "2026-06-01 22:57:00"
+    },
+    {
+        "event_id": "EVT_500598",
+        "user_id": "USR_1025",
+        "page": "cart",
+        "event_time": "2026-01-24 08:20:00"
+    },
+    {
+        "event_id": "EVT_500599",
+        "user_id": "USR_1088",
+        "page": "profile",
+        "event_time": "2026-02-11 22:46:00"
+    },
+    {
+        "event_id": "EVT_500600",
+        "user_id": "USR_1015",
+        "page": "home",
+        "event_time": "2026-01-30 22:28:00"
+    },
+    {
+        "event_id": "EVT_500601",
+        "user_id": "USR_1081",
+        "page": "product_details",
+        "event_time": "2026-01-22 16:45:00"
+    },
+    {
+        "event_id": "EVT_500602",
+        "user_id": "USR_1049",
+        "page": "profile",
+        "event_time": "2026-05-11 19:10:00"
+    },
+    {
+        "event_id": "EVT_500603",
+        "user_id": "USR_1048",
+        "page": "checkout",
+        "event_time": "2026-04-08 01:49:00"
+    },
+    {
+        "event_id": "EVT_500604",
+        "user_id": "USR_1021",
+        "page": "product_details",
+        "event_time": "2026-05-25 21:55:00"
+    },
+    {
+        "event_id": "EVT_500605",
+        "user_id": "USR_1019",
+        "page": "search",
+        "event_time": "2026-02-07 05:49:00"
+    },
+    {
+        "event_id": "EVT_500606",
+        "user_id": "USR_1091",
+        "page": "home",
+        "event_time": "2026-04-18 09:19:00"
+    },
+    {
+        "event_id": "EVT_500607",
+        "user_id": "USR_1093",
+        "page": "cart",
+        "event_time": "2026-03-15 20:11:00"
+    },
+    {
+        "event_id": "EVT_500608",
+        "user_id": "USR_1015",
+        "page": "search",
+        "event_time": "2026-02-21 00:39:00"
+    },
+    {
+        "event_id": "EVT_500609",
+        "user_id": "USR_1097",
+        "page": "product_details",
+        "event_time": "2026-01-04 14:31:00"
+    },
+    {
+        "event_id": "EVT_500610",
+        "user_id": "USR_1063",
+        "page": "checkout",
+        "event_time": "2026-01-02 19:56:00"
+    },
+    {
+        "event_id": "EVT_500611",
+        "user_id": "USR_1063",
+        "page": "search",
+        "event_time": "2026-02-25 18:42:00"
+    },
+    {
+        "event_id": "EVT_500612",
+        "user_id": "USR_1060",
+        "page": "cart",
+        "event_time": "2026-04-15 14:05:00"
+    },
+    {
+        "event_id": "EVT_500613",
+        "user_id": "USR_1076",
+        "page": "checkout",
+        "event_time": "2026-01-02 07:56:00"
+    },
+    {
+        "event_id": "EVT_500614",
+        "user_id": "USR_1070",
+        "page": "product_details",
+        "event_time": "2026-06-08 20:35:00"
+    },
+    {
+        "event_id": "EVT_500615",
+        "user_id": "USR_1026",
+        "page": "home",
+        "event_time": "2026-02-17 04:03:00"
+    },
+    {
+        "event_id": "EVT_500616",
+        "user_id": "USR_1083",
+        "page": "product_details",
+        "event_time": "2026-01-10 04:54:00"
+    },
+    {
+        "event_id": "EVT_500617",
+        "user_id": "USR_1004",
+        "page": "profile",
+        "event_time": "2026-05-28 19:19:00"
+    },
+    {
+        "event_id": "EVT_500618",
+        "user_id": "USR_1042",
+        "page": "home",
+        "event_time": "2026-01-13 03:26:00"
+    },
+    {
+        "event_id": "EVT_500619",
+        "user_id": "USR_1022",
+        "page": "search",
+        "event_time": "2026-06-22 09:39:00"
+    },
+    {
+        "event_id": "EVT_500620",
+        "user_id": "USR_1084",
+        "page": "profile",
+        "event_time": "2026-06-29 19:36:00"
+    },
+    {
+        "event_id": "EVT_500621",
+        "user_id": "USR_1071",
+        "page": "search",
+        "event_time": "2026-04-27 23:37:00"
+    },
+    {
+        "event_id": "EVT_500622",
+        "user_id": "USR_1046",
+        "page": "home",
+        "event_time": "2026-01-24 09:20:00"
+    },
+    {
+        "event_id": "EVT_500623",
+        "user_id": "USR_1047",
+        "page": "cart",
+        "event_time": "2026-01-18 13:53:00"
+    },
+    {
+        "event_id": "EVT_500624",
+        "user_id": "USR_1070",
+        "page": "home",
+        "event_time": "2026-03-16 15:08:00"
+    },
+    {
+        "event_id": "EVT_500625",
+        "user_id": "USR_1015",
+        "page": "profile",
+        "event_time": "2026-03-12 10:33:00"
+    },
+    {
+        "event_id": "EVT_500626",
+        "user_id": "USR_1052",
+        "page": "checkout",
+        "event_time": "2026-02-23 22:13:00"
+    },
+    {
+        "event_id": "EVT_500627",
+        "user_id": "USR_1078",
+        "page": "home",
+        "event_time": "2026-01-28 18:46:00"
+    },
+    {
+        "event_id": "EVT_500628",
+        "user_id": "USR_1080",
+        "page": "checkout",
+        "event_time": "2026-01-23 15:46:00"
+    },
+    {
+        "event_id": "EVT_500629",
+        "user_id": "USR_1088",
+        "page": "checkout",
+        "event_time": "2026-06-30 09:27:00"
+    },
+    {
+        "event_id": "EVT_500630",
+        "user_id": "USR_1077",
+        "page": "product_details",
+        "event_time": "2026-03-08 16:36:00"
+    },
+    {
+        "event_id": "EVT_500631",
+        "user_id": "USR_1079",
+        "page": "product_details",
+        "event_time": "2026-02-03 19:36:00"
+    },
+    {
+        "event_id": "EVT_500632",
+        "user_id": "USR_1063",
+        "page": "checkout",
+        "event_time": "2026-06-11 15:31:00"
+    },
+    {
+        "event_id": "EVT_500633",
+        "user_id": "USR_1023",
+        "page": "checkout",
+        "event_time": "2026-03-01 22:18:00"
+    },
+    {
+        "event_id": "EVT_500634",
+        "user_id": "USR_1024",
+        "page": "home",
+        "event_time": "2026-01-31 00:29:00"
+    },
+    {
+        "event_id": "EVT_500635",
+        "user_id": "USR_1080",
+        "page": "home",
+        "event_time": "2026-02-23 19:26:00"
+    },
+    {
+        "event_id": "EVT_500636",
+        "user_id": "USR_1052",
+        "page": "home",
+        "event_time": "2026-03-27 11:35:00"
+    },
+    {
+        "event_id": "EVT_500637",
+        "user_id": "USR_1081",
+        "page": "search",
+        "event_time": "2026-01-03 20:12:00"
+    },
+    {
+        "event_id": "EVT_500638",
+        "user_id": "USR_1088",
+        "page": "product_details",
+        "event_time": "2026-03-07 02:19:00"
+    },
+    {
+        "event_id": "EVT_500639",
+        "user_id": "USR_1038",
+        "page": "checkout",
+        "event_time": "2026-05-21 10:49:00"
+    },
+    {
+        "event_id": "EVT_500640",
+        "user_id": "USR_1000",
+        "page": "home",
+        "event_time": "2026-06-25 10:21:00"
+    },
+    {
+        "event_id": "EVT_500641",
+        "user_id": "USR_1050",
+        "page": "profile",
+        "event_time": "2026-05-26 19:01:00"
+    },
+    {
+        "event_id": "EVT_500642",
+        "user_id": "USR_1022",
+        "page": "search",
+        "event_time": "2026-03-26 10:59:00"
+    },
+    {
+        "event_id": "EVT_500643",
+        "user_id": "USR_1086",
+        "page": "cart",
+        "event_time": "2026-05-02 01:41:00"
+    },
+    {
+        "event_id": "EVT_500644",
+        "user_id": "USR_1017",
+        "page": "cart",
+        "event_time": "2026-02-09 20:29:00"
+    },
+    {
+        "event_id": "EVT_500645",
+        "user_id": "USR_1068",
+        "page": "product_details",
+        "event_time": "2026-04-29 13:59:00"
+    },
+    {
+        "event_id": "EVT_500646",
+        "user_id": "USR_1095",
+        "page": "home",
+        "event_time": "2026-05-14 09:36:00"
+    },
+    {
+        "event_id": "EVT_500647",
+        "user_id": "USR_1092",
+        "page": "profile",
+        "event_time": "2026-03-22 17:34:00"
+    },
+    {
+        "event_id": "EVT_500648",
+        "user_id": "USR_1002",
+        "page": "search",
+        "event_time": "2026-05-28 21:21:00"
+    },
+    {
+        "event_id": "EVT_500649",
+        "user_id": "USR_1045",
+        "page": "home",
+        "event_time": "2026-02-08 08:53:00"
+    },
+    {
+        "event_id": "EVT_500650",
+        "user_id": "USR_1003",
+        "page": "product_details",
+        "event_time": "2026-04-07 20:34:00"
+    },
+    {
+        "event_id": "EVT_500651",
+        "user_id": "USR_1021",
+        "page": "checkout",
+        "event_time": "2026-06-05 12:11:00"
+    },
+    {
+        "event_id": "EVT_500652",
+        "user_id": "USR_1076",
+        "page": "home",
+        "event_time": "2026-03-20 22:54:00"
+    },
+    {
+        "event_id": "EVT_500653",
+        "user_id": "USR_1040",
+        "page": "profile",
+        "event_time": "2026-01-09 08:26:00"
+    },
+    {
+        "event_id": "EVT_500654",
+        "user_id": "USR_1011",
+        "page": "cart",
+        "event_time": "2026-03-02 11:28:00"
+    },
+    {
+        "event_id": "EVT_500655",
+        "user_id": "USR_1038",
+        "page": "search",
+        "event_time": "2026-05-15 09:11:00"
+    },
+    {
+        "event_id": "EVT_500656",
+        "user_id": "USR_1014",
+        "page": "product_details",
+        "event_time": "2026-01-10 06:58:00"
+    },
+    {
+        "event_id": "EVT_500657",
+        "user_id": "USR_1011",
+        "page": "cart",
+        "event_time": "2026-05-10 00:51:00"
+    },
+    {
+        "event_id": "EVT_500658",
+        "user_id": "USR_1061",
+        "page": "checkout",
+        "event_time": "2026-02-09 06:21:00"
+    },
+    {
+        "event_id": "EVT_500659",
+        "user_id": "USR_1061",
+        "page": "profile",
+        "event_time": "2026-05-15 09:49:00"
+    },
+    {
+        "event_id": "EVT_500660",
+        "user_id": "USR_1041",
+        "page": "search",
+        "event_time": "2026-01-26 16:43:00"
+    },
+    {
+        "event_id": "EVT_500661",
+        "user_id": "USR_1016",
+        "page": "search",
+        "event_time": "2026-01-10 14:24:00"
+    },
+    {
+        "event_id": "EVT_500662",
+        "user_id": "USR_1091",
+        "page": "checkout",
+        "event_time": "2026-01-30 00:19:00"
+    },
+    {
+        "event_id": "EVT_500663",
+        "user_id": "USR_1005",
+        "page": "profile",
+        "event_time": "2026-06-02 02:21:00"
+    },
+    {
+        "event_id": "EVT_500664",
+        "user_id": "USR_1059",
+        "page": "home",
+        "event_time": "2026-01-27 16:49:00"
+    },
+    {
+        "event_id": "EVT_500665",
+        "user_id": "USR_1084",
+        "page": "profile",
+        "event_time": "2026-03-21 00:36:00"
+    },
+    {
+        "event_id": "EVT_500666",
+        "user_id": "USR_1097",
+        "page": "product_details",
+        "event_time": "2026-06-13 06:20:00"
+    },
+    {
+        "event_id": "EVT_500667",
+        "user_id": "USR_1025",
+        "page": "search",
+        "event_time": "2026-03-15 08:34:00"
+    },
+    {
+        "event_id": "EVT_500668",
+        "user_id": "USR_1040",
+        "page": "cart",
+        "event_time": "2026-06-21 03:17:00"
+    },
+    {
+        "event_id": "EVT_500669",
+        "user_id": "USR_1019",
+        "page": "search",
+        "event_time": "2026-03-12 03:00:00"
+    },
+    {
+        "event_id": "EVT_500670",
+        "user_id": "USR_1079",
+        "page": "checkout",
+        "event_time": "2026-05-12 03:13:00"
+    },
+    {
+        "event_id": "EVT_500671",
+        "user_id": "USR_1069",
+        "page": "product_details",
+        "event_time": "2026-05-21 10:17:00"
+    },
+    {
+        "event_id": "EVT_500672",
+        "user_id": "USR_1018",
+        "page": "profile",
+        "event_time": "2026-03-14 18:15:00"
+    },
+    {
+        "event_id": "EVT_500673",
+        "user_id": "USR_1021",
+        "page": "home",
+        "event_time": "2026-03-21 19:57:00"
+    },
+    {
+        "event_id": "EVT_500674",
+        "user_id": "USR_1043",
+        "page": "checkout",
+        "event_time": "2026-04-24 01:08:00"
+    },
+    {
+        "event_id": "EVT_500675",
+        "user_id": "USR_1003",
+        "page": "cart",
+        "event_time": "2026-06-22 01:06:00"
+    },
+    {
+        "event_id": "EVT_500676",
+        "user_id": "USR_1049",
+        "page": "home",
+        "event_time": "2026-01-23 13:25:00"
+    },
+    {
+        "event_id": "EVT_500677",
+        "user_id": "USR_1022",
+        "page": "profile",
+        "event_time": "2026-06-02 18:40:00"
+    },
+    {
+        "event_id": "EVT_500678",
+        "user_id": "USR_1088",
+        "page": "profile",
+        "event_time": "2026-04-25 19:22:00"
+    },
+    {
+        "event_id": "EVT_500679",
+        "user_id": "USR_1039",
+        "page": "product_details",
+        "event_time": "2026-02-20 22:48:00"
+    },
+    {
+        "event_id": "EVT_500680",
+        "user_id": "USR_1085",
+        "page": "checkout",
+        "event_time": "2026-01-21 14:36:00"
+    },
+    {
+        "event_id": "EVT_500681",
+        "user_id": "USR_1016",
+        "page": "home",
+        "event_time": "2026-06-28 14:06:00"
+    },
+    {
+        "event_id": "EVT_500682",
+        "user_id": "USR_1058",
+        "page": "product_details",
+        "event_time": "2026-06-25 20:45:00"
+    },
+    {
+        "event_id": "EVT_500683",
+        "user_id": "USR_1098",
+        "page": "cart",
+        "event_time": "2026-05-01 07:14:00"
+    },
+    {
+        "event_id": "EVT_500684",
+        "user_id": "USR_1018",
+        "page": "checkout",
+        "event_time": "2026-03-08 11:25:00"
+    },
+    {
+        "event_id": "EVT_500685",
+        "user_id": "USR_1023",
+        "page": "profile",
+        "event_time": "2026-06-20 10:50:00"
+    },
+    {
+        "event_id": "EVT_500686",
+        "user_id": "USR_1041",
+        "page": "cart",
+        "event_time": "2026-05-05 00:04:00"
+    },
+    {
+        "event_id": "EVT_500687",
+        "user_id": "USR_1060",
+        "page": "home",
+        "event_time": "2026-03-31 15:29:00"
+    },
+    {
+        "event_id": "EVT_500688",
+        "user_id": "USR_1021",
+        "page": "product_details",
+        "event_time": "2026-03-31 19:36:00"
+    },
+    {
+        "event_id": "EVT_500689",
+        "user_id": "USR_1016",
+        "page": "checkout",
+        "event_time": "2026-01-27 12:52:00"
+    },
+    {
+        "event_id": "EVT_500690",
+        "user_id": "USR_1091",
+        "page": "home",
+        "event_time": "2026-03-25 17:41:00"
+    },
+    {
+        "event_id": "EVT_500691",
+        "user_id": "USR_1009",
+        "page": "product_details",
+        "event_time": "2026-05-17 14:25:00"
+    },
+    {
+        "event_id": "EVT_500692",
+        "user_id": "USR_1075",
+        "page": "cart",
+        "event_time": "2026-03-03 19:15:00"
+    },
+    {
+        "event_id": "EVT_500693",
+        "user_id": "USR_1070",
+        "page": "search",
+        "event_time": "2026-05-04 12:04:00"
+    },
+    {
+        "event_id": "EVT_500694",
+        "user_id": "USR_1043",
+        "page": "search",
+        "event_time": "2026-06-27 18:27:00"
+    },
+    {
+        "event_id": "EVT_500695",
+        "user_id": "USR_1055",
+        "page": "checkout",
+        "event_time": "2026-03-29 17:44:00"
+    },
+    {
+        "event_id": "EVT_500696",
+        "user_id": "USR_1030",
+        "page": "search",
+        "event_time": "2026-06-19 21:04:00"
+    },
+    {
+        "event_id": "EVT_500697",
+        "user_id": "USR_1094",
+        "page": "profile",
+        "event_time": "2026-05-27 15:07:00"
+    },
+    {
+        "event_id": "EVT_500698",
+        "user_id": "USR_1075",
+        "page": "checkout",
+        "event_time": "2026-04-29 10:35:00"
+    },
+    {
+        "event_id": "EVT_500699",
+        "user_id": "USR_1012",
+        "page": "cart",
+        "event_time": "2026-02-15 09:25:00"
+    },
+    {
+        "event_id": "EVT_500700",
+        "user_id": "USR_1008",
+        "page": "checkout",
+        "event_time": "2026-01-28 21:52:00"
+    },
+    {
+        "event_id": "EVT_500701",
+        "user_id": "USR_1076",
+        "page": "cart",
+        "event_time": "2026-03-25 15:41:00"
+    },
+    {
+        "event_id": "EVT_500702",
+        "user_id": "USR_1084",
+        "page": "home",
+        "event_time": "2026-01-24 06:52:00"
+    },
+    {
+        "event_id": "EVT_500703",
+        "user_id": "USR_1017",
+        "page": "checkout",
+        "event_time": "2026-06-12 00:48:00"
+    },
+    {
+        "event_id": "EVT_500704",
+        "user_id": "USR_1018",
+        "page": "profile",
+        "event_time": "2026-02-08 14:34:00"
+    },
+    {
+        "event_id": "EVT_500705",
+        "user_id": "USR_1037",
+        "page": "cart",
+        "event_time": "2026-06-07 18:28:00"
+    },
+    {
+        "event_id": "EVT_500706",
+        "user_id": "USR_1025",
+        "page": "search",
+        "event_time": "2026-06-24 10:19:00"
+    },
+    {
+        "event_id": "EVT_500707",
+        "user_id": "USR_1072",
+        "page": "profile",
+        "event_time": "2026-03-19 13:45:00"
+    },
+    {
+        "event_id": "EVT_500708",
+        "user_id": "USR_1044",
+        "page": "home",
+        "event_time": "2026-05-30 00:39:00"
+    },
+    {
+        "event_id": "EVT_500709",
+        "user_id": "USR_1065",
+        "page": "cart",
+        "event_time": "2026-02-02 09:03:00"
+    },
+    {
+        "event_id": "EVT_500710",
+        "user_id": "USR_1047",
+        "page": "checkout",
+        "event_time": "2026-01-14 00:45:00"
+    },
+    {
+        "event_id": "EVT_500711",
+        "user_id": "USR_1071",
+        "page": "product_details",
+        "event_time": "2026-01-29 09:55:00"
+    },
+    {
+        "event_id": "EVT_500712",
+        "user_id": "USR_1003",
+        "page": "search",
+        "event_time": "2026-04-21 22:37:00"
+    },
+    {
+        "event_id": "EVT_500713",
+        "user_id": "USR_1050",
+        "page": "profile",
+        "event_time": "2026-03-23 22:24:00"
+    },
+    {
+        "event_id": "EVT_500714",
+        "user_id": "USR_1051",
+        "page": "cart",
+        "event_time": "2026-04-22 17:13:00"
+    },
+    {
+        "event_id": "EVT_500715",
+        "user_id": "USR_1084",
+        "page": "search",
+        "event_time": "2026-05-02 04:12:00"
+    },
+    {
+        "event_id": "EVT_500716",
+        "user_id": "USR_1071",
+        "page": "cart",
+        "event_time": "2026-04-03 13:09:00"
+    },
+    {
+        "event_id": "EVT_500717",
+        "user_id": "USR_1036",
+        "page": "profile",
+        "event_time": "2026-02-02 04:00:00"
+    },
+    {
+        "event_id": "EVT_500718",
+        "user_id": "USR_1009",
+        "page": "profile",
+        "event_time": "2026-01-05 04:46:00"
+    },
+    {
+        "event_id": "EVT_500719",
+        "user_id": "USR_1062",
+        "page": "profile",
+        "event_time": "2026-04-22 04:05:00"
+    },
+    {
+        "event_id": "EVT_500720",
+        "user_id": "USR_1017",
+        "page": "profile",
+        "event_time": "2026-04-17 14:57:00"
+    },
+    {
+        "event_id": "EVT_500721",
+        "user_id": "USR_1089",
+        "page": "checkout",
+        "event_time": "2026-04-19 19:11:00"
+    },
+    {
+        "event_id": "EVT_500722",
+        "user_id": "USR_1058",
+        "page": "checkout",
+        "event_time": "2026-04-19 17:52:00"
+    },
+    {
+        "event_id": "EVT_500723",
+        "user_id": "USR_1057",
+        "page": "cart",
+        "event_time": "2026-04-01 07:11:00"
+    },
+    {
+        "event_id": "EVT_500724",
+        "user_id": "USR_1054",
+        "page": "checkout",
+        "event_time": "2026-01-02 18:31:00"
+    },
+    {
+        "event_id": "EVT_500725",
+        "user_id": "USR_1093",
+        "page": "search",
+        "event_time": "2026-05-09 08:26:00"
+    },
+    {
+        "event_id": "EVT_500726",
+        "user_id": "USR_1069",
+        "page": "checkout",
+        "event_time": "2026-04-04 01:02:00"
+    },
+    {
+        "event_id": "EVT_500727",
+        "user_id": "USR_1072",
+        "page": "cart",
+        "event_time": "2026-06-30 11:07:00"
+    },
+    {
+        "event_id": "EVT_500728",
+        "user_id": "USR_1074",
+        "page": "cart",
+        "event_time": "2026-06-26 02:09:00"
+    },
+    {
+        "event_id": "EVT_500729",
+        "user_id": "USR_1093",
+        "page": "profile",
+        "event_time": "2026-05-15 08:29:00"
+    },
+    {
+        "event_id": "EVT_500730",
+        "user_id": "USR_1066",
+        "page": "home",
+        "event_time": "2026-05-14 19:05:00"
+    },
+    {
+        "event_id": "EVT_500731",
+        "user_id": "USR_1031",
+        "page": "cart",
+        "event_time": "2026-06-11 23:42:00"
+    },
+    {
+        "event_id": "EVT_500732",
+        "user_id": "USR_1085",
+        "page": "home",
+        "event_time": "2026-06-25 20:34:00"
+    },
+    {
+        "event_id": "EVT_500733",
+        "user_id": "USR_1074",
+        "page": "product_details",
+        "event_time": "2026-06-06 01:57:00"
+    },
+    {
+        "event_id": "EVT_500734",
+        "user_id": "USR_1043",
+        "page": "checkout",
+        "event_time": "2026-01-03 15:29:00"
+    },
+    {
+        "event_id": "EVT_500735",
+        "user_id": "USR_1065",
+        "page": "cart",
+        "event_time": "2026-05-27 23:21:00"
+    },
+    {
+        "event_id": "EVT_500736",
+        "user_id": "USR_1053",
+        "page": "product_details",
+        "event_time": "2026-03-17 09:10:00"
+    },
+    {
+        "event_id": "EVT_500737",
+        "user_id": "USR_1004",
+        "page": "profile",
+        "event_time": "2026-06-02 23:19:00"
+    },
+    {
+        "event_id": "EVT_500738",
+        "user_id": "USR_1093",
+        "page": "checkout",
+        "event_time": "2026-03-08 01:40:00"
+    },
+    {
+        "event_id": "EVT_500739",
+        "user_id": "USR_1060",
+        "page": "checkout",
+        "event_time": "2026-02-13 18:03:00"
+    },
+    {
+        "event_id": "EVT_500740",
+        "user_id": "USR_1084",
+        "page": "product_details",
+        "event_time": "2026-06-09 00:18:00"
+    },
+    {
+        "event_id": "EVT_500741",
+        "user_id": "USR_1062",
+        "page": "home",
+        "event_time": "2026-02-02 16:04:00"
+    },
+    {
+        "event_id": "EVT_500742",
+        "user_id": "USR_1035",
+        "page": "product_details",
+        "event_time": "2026-02-03 19:17:00"
+    },
+    {
+        "event_id": "EVT_500743",
+        "user_id": "USR_1035",
+        "page": "product_details",
+        "event_time": "2026-01-04 23:07:00"
+    },
+    {
+        "event_id": "EVT_500744",
+        "user_id": "USR_1077",
+        "page": "search",
+        "event_time": "2026-06-01 23:09:00"
+    },
+    {
+        "event_id": "EVT_500745",
+        "user_id": "USR_1084",
+        "page": "cart",
+        "event_time": "2026-04-05 05:16:00"
+    },
+    {
+        "event_id": "EVT_500746",
+        "user_id": "USR_1089",
+        "page": "search",
+        "event_time": "2026-05-05 05:51:00"
+    },
+    {
+        "event_id": "EVT_500747",
+        "user_id": "USR_1067",
+        "page": "home",
+        "event_time": "2026-03-29 02:09:00"
+    },
+    {
+        "event_id": "EVT_500748",
+        "user_id": "USR_1076",
+        "page": "search",
+        "event_time": "2026-05-07 13:49:00"
+    },
+    {
+        "event_id": "EVT_500749",
+        "user_id": "USR_1049",
+        "page": "search",
+        "event_time": "2026-06-19 14:46:00"
+    },
+    {
+        "event_id": "EVT_500750",
+        "user_id": "USR_1081",
+        "page": "search",
+        "event_time": "2026-02-23 18:46:00"
+    },
+    {
+        "event_id": "EVT_500751",
+        "user_id": "USR_1044",
+        "page": "home",
+        "event_time": "2026-06-14 08:48:00"
+    },
+    {
+        "event_id": "EVT_500752",
+        "user_id": "USR_1014",
+        "page": "home",
+        "event_time": "2026-02-12 14:25:00"
+    },
+    {
+        "event_id": "EVT_500753",
+        "user_id": "USR_1060",
+        "page": "product_details",
+        "event_time": "2026-05-02 23:48:00"
+    },
+    {
+        "event_id": "EVT_500754",
+        "user_id": "USR_1068",
+        "page": "search",
+        "event_time": "2026-04-08 21:45:00"
+    },
+    {
+        "event_id": "EVT_500755",
+        "user_id": "USR_1049",
+        "page": "cart",
+        "event_time": "2026-03-09 04:33:00"
+    },
+    {
+        "event_id": "EVT_500756",
+        "user_id": "USR_1055",
+        "page": "home",
+        "event_time": "2026-03-15 14:24:00"
+    },
+    {
+        "event_id": "EVT_500757",
+        "user_id": "USR_1086",
+        "page": "product_details",
+        "event_time": "2026-05-16 21:02:00"
+    },
+    {
+        "event_id": "EVT_500758",
+        "user_id": "USR_1012",
+        "page": "checkout",
+        "event_time": "2026-06-13 11:54:00"
+    },
+    {
+        "event_id": "EVT_500759",
+        "user_id": "USR_1055",
+        "page": "checkout",
+        "event_time": "2026-06-16 08:21:00"
+    },
+    {
+        "event_id": "EVT_500760",
+        "user_id": "USR_1034",
+        "page": "product_details",
+        "event_time": "2026-01-26 08:41:00"
+    },
+    {
+        "event_id": "EVT_500761",
+        "user_id": "USR_1074",
+        "page": "cart",
+        "event_time": "2026-04-29 21:47:00"
+    },
+    {
+        "event_id": "EVT_500762",
+        "user_id": "USR_1030",
+        "page": "profile",
+        "event_time": "2026-06-22 18:49:00"
+    },
+    {
+        "event_id": "EVT_500763",
+        "user_id": "USR_1024",
+        "page": "checkout",
+        "event_time": "2026-03-28 21:44:00"
+    },
+    {
+        "event_id": "EVT_500764",
+        "user_id": "USR_1023",
+        "page": "product_details",
+        "event_time": "2026-05-21 00:43:00"
+    },
+    {
+        "event_id": "EVT_500765",
+        "user_id": "USR_1001",
+        "page": "home",
+        "event_time": "2026-01-04 13:06:00"
+    },
+    {
+        "event_id": "EVT_500766",
+        "user_id": "USR_1067",
+        "page": "home",
+        "event_time": "2026-06-25 14:22:00"
+    },
+    {
+        "event_id": "EVT_500767",
+        "user_id": "USR_1028",
+        "page": "profile",
+        "event_time": "2026-03-14 08:12:00"
+    },
+    {
+        "event_id": "EVT_500768",
+        "user_id": "USR_1004",
+        "page": "home",
+        "event_time": "2026-06-08 02:03:00"
+    },
+    {
+        "event_id": "EVT_500769",
+        "user_id": "USR_1076",
+        "page": "profile",
+        "event_time": "2026-02-25 19:40:00"
+    },
+    {
+        "event_id": "EVT_500770",
+        "user_id": "USR_1015",
+        "page": "profile",
+        "event_time": "2026-01-31 02:54:00"
+    },
+    {
+        "event_id": "EVT_500771",
+        "user_id": "USR_1077",
+        "page": "search",
+        "event_time": "2026-04-07 21:48:00"
+    },
+    {
+        "event_id": "EVT_500772",
+        "user_id": "USR_1082",
+        "page": "checkout",
+        "event_time": "2026-02-17 03:44:00"
+    },
+    {
+        "event_id": "EVT_500773",
+        "user_id": "USR_1023",
+        "page": "product_details",
+        "event_time": "2026-03-17 14:42:00"
+    },
+    {
+        "event_id": "EVT_500774",
+        "user_id": "USR_1009",
+        "page": "profile",
+        "event_time": "2026-04-27 08:49:00"
+    },
+    {
+        "event_id": "EVT_500775",
+        "user_id": "USR_1054",
+        "page": "profile",
+        "event_time": "2026-06-20 10:16:00"
+    },
+    {
+        "event_id": "EVT_500776",
+        "user_id": "USR_1020",
+        "page": "home",
+        "event_time": "2026-03-12 01:24:00"
+    },
+    {
+        "event_id": "EVT_500777",
+        "user_id": "USR_1049",
+        "page": "product_details",
+        "event_time": "2026-01-16 08:52:00"
+    },
+    {
+        "event_id": "EVT_500778",
+        "user_id": "USR_1033",
+        "page": "search",
+        "event_time": "2026-04-23 02:31:00"
+    },
+    {
+        "event_id": "EVT_500779",
+        "user_id": "USR_1025",
+        "page": "checkout",
+        "event_time": "2026-04-11 05:41:00"
+    },
+    {
+        "event_id": "EVT_500780",
+        "user_id": "USR_1062",
+        "page": "home",
+        "event_time": "2026-02-06 17:49:00"
+    },
+    {
+        "event_id": "EVT_500781",
+        "user_id": "USR_1055",
+        "page": "search",
+        "event_time": "2026-06-07 20:06:00"
+    },
+    {
+        "event_id": "EVT_500782",
+        "user_id": "USR_1056",
+        "page": "profile",
+        "event_time": "2026-03-08 03:02:00"
+    },
+    {
+        "event_id": "EVT_500783",
+        "user_id": "USR_1009",
+        "page": "home",
+        "event_time": "2026-05-27 23:16:00"
+    },
+    {
+        "event_id": "EVT_500784",
+        "user_id": "USR_1099",
+        "page": "cart",
+        "event_time": "2026-01-05 15:09:00"
+    },
+    {
+        "event_id": "EVT_500785",
+        "user_id": "USR_1083",
+        "page": "profile",
+        "event_time": "2026-01-01 01:42:00"
+    },
+    {
+        "event_id": "EVT_500786",
+        "user_id": "USR_1049",
+        "page": "product_details",
+        "event_time": "2026-02-08 22:21:00"
+    },
+    {
+        "event_id": "EVT_500787",
+        "user_id": "USR_1050",
+        "page": "checkout",
+        "event_time": "2026-01-01 16:45:00"
+    },
+    {
+        "event_id": "EVT_500788",
+        "user_id": "USR_1098",
+        "page": "cart",
+        "event_time": "2026-05-03 13:25:00"
+    },
+    {
+        "event_id": "EVT_500789",
+        "user_id": "USR_1093",
+        "page": "home",
+        "event_time": "2026-05-19 07:00:00"
+    },
+    {
+        "event_id": "EVT_500790",
+        "user_id": "USR_1049",
+        "page": "profile",
+        "event_time": "2026-05-04 03:36:00"
+    },
+    {
+        "event_id": "EVT_500791",
+        "user_id": "USR_1068",
+        "page": "product_details",
+        "event_time": "2026-03-27 21:19:00"
+    },
+    {
+        "event_id": "EVT_500792",
+        "user_id": "USR_1051",
+        "page": "home",
+        "event_time": "2026-06-11 20:05:00"
+    },
+    {
+        "event_id": "EVT_500793",
+        "user_id": "USR_1046",
+        "page": "checkout",
+        "event_time": "2026-03-29 02:53:00"
+    },
+    {
+        "event_id": "EVT_500794",
+        "user_id": "USR_1058",
+        "page": "product_details",
+        "event_time": "2026-06-15 06:11:00"
+    },
+    {
+        "event_id": "EVT_500795",
+        "user_id": "USR_1070",
+        "page": "home",
+        "event_time": "2026-04-09 21:12:00"
+    },
+    {
+        "event_id": "EVT_500796",
+        "user_id": "USR_1038",
+        "page": "profile",
+        "event_time": "2026-04-10 03:40:00"
+    },
+    {
+        "event_id": "EVT_500797",
+        "user_id": "USR_1088",
+        "page": "product_details",
+        "event_time": "2026-05-05 02:56:00"
+    },
+    {
+        "event_id": "EVT_500798",
+        "user_id": "USR_1080",
+        "page": "cart",
+        "event_time": "2026-02-18 04:02:00"
+    },
+    {
+        "event_id": "EVT_500799",
+        "user_id": "USR_1024",
+        "page": "home",
+        "event_time": "2026-06-01 07:31:00"
+    },
+    {
+        "event_id": "EVT_500800",
+        "user_id": "USR_1049",
+        "page": "home",
+        "event_time": "2026-05-19 20:19:00"
+    },
+    {
+        "event_id": "EVT_500801",
+        "user_id": "USR_1063",
+        "page": "checkout",
+        "event_time": "2026-04-26 00:02:00"
+    },
+    {
+        "event_id": "EVT_500802",
+        "user_id": "USR_1043",
+        "page": "home",
+        "event_time": "2026-03-28 23:02:00"
+    },
+    {
+        "event_id": "EVT_500803",
+        "user_id": "USR_1051",
+        "page": "home",
+        "event_time": "2026-02-24 20:42:00"
+    },
+    {
+        "event_id": "EVT_500804",
+        "user_id": "USR_1066",
+        "page": "cart",
+        "event_time": "2026-06-23 17:09:00"
+    },
+    {
+        "event_id": "EVT_500805",
+        "user_id": "USR_1094",
+        "page": "checkout",
+        "event_time": "2026-03-01 02:02:00"
+    },
+    {
+        "event_id": "EVT_500806",
+        "user_id": "USR_1094",
+        "page": "search",
+        "event_time": "2026-05-06 20:01:00"
+    },
+    {
+        "event_id": "EVT_500807",
+        "user_id": "USR_1060",
+        "page": "checkout",
+        "event_time": "2026-01-12 07:44:00"
+    },
+    {
+        "event_id": "EVT_500808",
+        "user_id": "USR_1083",
+        "page": "search",
+        "event_time": "2026-01-04 05:40:00"
+    },
+    {
+        "event_id": "EVT_500809",
+        "user_id": "USR_1006",
+        "page": "product_details",
+        "event_time": "2026-01-25 14:39:00"
+    },
+    {
+        "event_id": "EVT_500810",
+        "user_id": "USR_1021",
+        "page": "checkout",
+        "event_time": "2026-01-17 03:07:00"
+    },
+    {
+        "event_id": "EVT_500811",
+        "user_id": "USR_1063",
+        "page": "checkout",
+        "event_time": "2026-06-07 07:04:00"
+    },
+    {
+        "event_id": "EVT_500812",
+        "user_id": "USR_1025",
+        "page": "cart",
+        "event_time": "2026-03-28 23:43:00"
+    },
+    {
+        "event_id": "EVT_500813",
+        "user_id": "USR_1051",
+        "page": "product_details",
+        "event_time": "2026-01-31 21:36:00"
+    },
+    {
+        "event_id": "EVT_500814",
+        "user_id": "USR_1069",
+        "page": "search",
+        "event_time": "2026-03-24 06:48:00"
+    },
+    {
+        "event_id": "EVT_500815",
+        "user_id": "USR_1005",
+        "page": "checkout",
+        "event_time": "2026-02-14 10:04:00"
+    },
+    {
+        "event_id": "EVT_500816",
+        "user_id": "USR_1015",
+        "page": "product_details",
+        "event_time": "2026-02-06 13:10:00"
+    },
+    {
+        "event_id": "EVT_500817",
+        "user_id": "USR_1089",
+        "page": "product_details",
+        "event_time": "2026-05-22 05:28:00"
+    },
+    {
+        "event_id": "EVT_500818",
+        "user_id": "USR_1031",
+        "page": "checkout",
+        "event_time": "2026-01-11 04:06:00"
+    },
+    {
+        "event_id": "EVT_500819",
+        "user_id": "USR_1080",
+        "page": "checkout",
+        "event_time": "2026-04-07 05:01:00"
+    },
+    {
+        "event_id": "EVT_500820",
+        "user_id": "USR_1062",
+        "page": "home",
+        "event_time": "2026-01-02 00:11:00"
+    },
+    {
+        "event_id": "EVT_500821",
+        "user_id": "USR_1011",
+        "page": "profile",
+        "event_time": "2026-06-16 18:56:00"
+    },
+    {
+        "event_id": "EVT_500822",
+        "user_id": "USR_1036",
+        "page": "cart",
+        "event_time": "2026-06-27 15:44:00"
+    },
+    {
+        "event_id": "EVT_500823",
+        "user_id": "USR_1016",
+        "page": "search",
+        "event_time": "2026-02-06 20:17:00"
+    },
+    {
+        "event_id": "EVT_500824",
+        "user_id": "USR_1066",
+        "page": "cart",
+        "event_time": "2026-04-16 07:11:00"
+    },
+    {
+        "event_id": "EVT_500825",
+        "user_id": "USR_1078",
+        "page": "profile",
+        "event_time": "2026-01-10 19:11:00"
+    },
+    {
+        "event_id": "EVT_500826",
+        "user_id": "USR_1091",
+        "page": "cart",
+        "event_time": "2026-06-06 02:40:00"
+    },
+    {
+        "event_id": "EVT_500827",
+        "user_id": "USR_1038",
+        "page": "product_details",
+        "event_time": "2026-04-18 00:35:00"
+    },
+    {
+        "event_id": "EVT_500828",
+        "user_id": "USR_1030",
+        "page": "search",
+        "event_time": "2026-01-31 16:06:00"
+    },
+    {
+        "event_id": "EVT_500829",
+        "user_id": "USR_1079",
+        "page": "product_details",
+        "event_time": "2026-05-19 16:14:00"
+    },
+    {
+        "event_id": "EVT_500830",
+        "user_id": "USR_1059",
+        "page": "profile",
+        "event_time": "2026-06-18 06:17:00"
+    },
+    {
+        "event_id": "EVT_500831",
+        "user_id": "USR_1006",
+        "page": "search",
+        "event_time": "2026-01-29 04:43:00"
+    },
+    {
+        "event_id": "EVT_500832",
+        "user_id": "USR_1060",
+        "page": "cart",
+        "event_time": "2026-02-15 05:42:00"
+    },
+    {
+        "event_id": "EVT_500833",
+        "user_id": "USR_1005",
+        "page": "home",
+        "event_time": "2026-06-15 11:18:00"
+    },
+    {
+        "event_id": "EVT_500834",
+        "user_id": "USR_1026",
+        "page": "cart",
+        "event_time": "2026-03-06 10:39:00"
+    },
+    {
+        "event_id": "EVT_500835",
+        "user_id": "USR_1097",
+        "page": "cart",
+        "event_time": "2026-01-12 03:47:00"
+    },
+    {
+        "event_id": "EVT_500836",
+        "user_id": "USR_1006",
+        "page": "checkout",
+        "event_time": "2026-02-15 05:50:00"
+    },
+    {
+        "event_id": "EVT_500837",
+        "user_id": "USR_1003",
+        "page": "cart",
+        "event_time": "2026-05-12 03:04:00"
+    },
+    {
+        "event_id": "EVT_500838",
+        "user_id": "USR_1030",
+        "page": "profile",
+        "event_time": "2026-04-24 18:37:00"
+    },
+    {
+        "event_id": "EVT_500839",
+        "user_id": "USR_1041",
+        "page": "cart",
+        "event_time": "2026-02-20 23:43:00"
+    },
+    {
+        "event_id": "EVT_500840",
+        "user_id": "USR_1041",
+        "page": "search",
+        "event_time": "2026-01-29 10:14:00"
+    },
+    {
+        "event_id": "EVT_500841",
+        "user_id": "USR_1012",
+        "page": "search",
+        "event_time": "2026-04-16 06:24:00"
+    },
+    {
+        "event_id": "EVT_500842",
+        "user_id": "USR_1028",
+        "page": "home",
+        "event_time": "2026-05-01 18:31:00"
+    },
+    {
+        "event_id": "EVT_500843",
+        "user_id": "USR_1006",
+        "page": "cart",
+        "event_time": "2026-02-07 06:59:00"
+    },
+    {
+        "event_id": "EVT_500844",
+        "user_id": "USR_1078",
+        "page": "cart",
+        "event_time": "2026-02-15 12:23:00"
+    },
+    {
+        "event_id": "EVT_500845",
+        "user_id": "USR_1017",
+        "page": "cart",
+        "event_time": "2026-02-19 20:22:00"
+    },
+    {
+        "event_id": "EVT_500846",
+        "user_id": "USR_1034",
+        "page": "search",
+        "event_time": "2026-03-27 04:02:00"
+    },
+    {
+        "event_id": "EVT_500847",
+        "user_id": "USR_1088",
+        "page": "checkout",
+        "event_time": "2026-01-16 08:08:00"
+    },
+    {
+        "event_id": "EVT_500848",
+        "user_id": "USR_1014",
+        "page": "cart",
+        "event_time": "2026-04-28 13:10:00"
+    },
+    {
+        "event_id": "EVT_500849",
+        "user_id": "USR_1097",
+        "page": "product_details",
+        "event_time": "2026-02-26 09:38:00"
+    },
+    {
+        "event_id": "EVT_500850",
+        "user_id": "USR_1020",
+        "page": "profile",
+        "event_time": "2026-06-06 05:36:00"
+    },
+    {
+        "event_id": "EVT_500851",
+        "user_id": "USR_1070",
+        "page": "search",
+        "event_time": "2026-01-23 13:54:00"
+    },
+    {
+        "event_id": "EVT_500852",
+        "user_id": "USR_1066",
+        "page": "cart",
+        "event_time": "2026-02-25 18:30:00"
+    },
+    {
+        "event_id": "EVT_500853",
+        "user_id": "USR_1059",
+        "page": "product_details",
+        "event_time": "2026-01-04 23:27:00"
+    },
+    {
+        "event_id": "EVT_500854",
+        "user_id": "USR_1094",
+        "page": "search",
+        "event_time": "2026-03-05 10:27:00"
+    },
+    {
+        "event_id": "EVT_500855",
+        "user_id": "USR_1074",
+        "page": "search",
+        "event_time": "2026-06-01 04:58:00"
+    },
+    {
+        "event_id": "EVT_500856",
+        "user_id": "USR_1073",
+        "page": "home",
+        "event_time": "2026-04-17 01:02:00"
+    },
+    {
+        "event_id": "EVT_500857",
+        "user_id": "USR_1060",
+        "page": "profile",
+        "event_time": "2026-05-10 01:27:00"
+    },
+    {
+        "event_id": "EVT_500858",
+        "user_id": "USR_1067",
+        "page": "cart",
+        "event_time": "2026-05-03 22:52:00"
+    },
+    {
+        "event_id": "EVT_500859",
+        "user_id": "USR_1012",
+        "page": "cart",
+        "event_time": "2026-05-07 07:05:00"
+    },
+    {
+        "event_id": "EVT_500860",
+        "user_id": "USR_1071",
+        "page": "home",
+        "event_time": "2026-06-27 23:26:00"
+    },
+    {
+        "event_id": "EVT_500861",
+        "user_id": "USR_1027",
+        "page": "search",
+        "event_time": "2026-04-02 09:15:00"
+    },
+    {
+        "event_id": "EVT_500862",
+        "user_id": "USR_1082",
+        "page": "home",
+        "event_time": "2026-01-05 15:42:00"
+    },
+    {
+        "event_id": "EVT_500863",
+        "user_id": "USR_1039",
+        "page": "search",
+        "event_time": "2026-06-30 14:54:00"
+    },
+    {
+        "event_id": "EVT_500864",
+        "user_id": "USR_1073",
+        "page": "profile",
+        "event_time": "2026-05-30 00:29:00"
+    },
+    {
+        "event_id": "EVT_500865",
+        "user_id": "USR_1059",
+        "page": "search",
+        "event_time": "2026-06-30 12:11:00"
+    },
+    {
+        "event_id": "EVT_500866",
+        "user_id": "USR_1047",
+        "page": "profile",
+        "event_time": "2026-04-29 22:40:00"
+    },
+    {
+        "event_id": "EVT_500867",
+        "user_id": "USR_1000",
+        "page": "profile",
+        "event_time": "2026-01-19 12:57:00"
+    },
+    {
+        "event_id": "EVT_500868",
+        "user_id": "USR_1088",
+        "page": "product_details",
+        "event_time": "2026-05-16 01:18:00"
+    },
+    {
+        "event_id": "EVT_500869",
+        "user_id": "USR_1054",
+        "page": "product_details",
+        "event_time": "2026-06-28 19:34:00"
+    },
+    {
+        "event_id": "EVT_500870",
+        "user_id": "USR_1073",
+        "page": "search",
+        "event_time": "2026-06-25 02:39:00"
+    },
+    {
+        "event_id": "EVT_500871",
+        "user_id": "USR_1042",
+        "page": "profile",
+        "event_time": "2026-01-15 16:58:00"
+    },
+    {
+        "event_id": "EVT_500872",
+        "user_id": "USR_1086",
+        "page": "product_details",
+        "event_time": "2026-01-14 03:24:00"
+    },
+    {
+        "event_id": "EVT_500873",
+        "user_id": "USR_1046",
+        "page": "cart",
+        "event_time": "2026-06-08 01:23:00"
+    },
+    {
+        "event_id": "EVT_500874",
+        "user_id": "USR_1046",
+        "page": "search",
+        "event_time": "2026-06-15 17:45:00"
+    },
+    {
+        "event_id": "EVT_500875",
+        "user_id": "USR_1008",
+        "page": "checkout",
+        "event_time": "2026-02-22 04:21:00"
+    },
+    {
+        "event_id": "EVT_500876",
+        "user_id": "USR_1030",
+        "page": "checkout",
+        "event_time": "2026-01-30 20:30:00"
+    },
+    {
+        "event_id": "EVT_500877",
+        "user_id": "USR_1094",
+        "page": "checkout",
+        "event_time": "2026-06-29 06:48:00"
+    },
+    {
+        "event_id": "EVT_500878",
+        "user_id": "USR_1095",
+        "page": "search",
+        "event_time": "2026-03-24 11:57:00"
+    },
+    {
+        "event_id": "EVT_500879",
+        "user_id": "USR_1034",
+        "page": "checkout",
+        "event_time": "2026-06-24 13:17:00"
+    },
+    {
+        "event_id": "EVT_500880",
+        "user_id": "USR_1006",
+        "page": "home",
+        "event_time": "2026-04-06 11:28:00"
+    },
+    {
+        "event_id": "EVT_500881",
+        "user_id": "USR_1062",
+        "page": "checkout",
+        "event_time": "2026-05-15 03:30:00"
+    },
+    {
+        "event_id": "EVT_500882",
+        "user_id": "USR_1090",
+        "page": "checkout",
+        "event_time": "2026-06-23 17:57:00"
+    },
+    {
+        "event_id": "EVT_500883",
+        "user_id": "USR_1037",
+        "page": "cart",
+        "event_time": "2026-06-08 11:51:00"
+    },
+    {
+        "event_id": "EVT_500884",
+        "user_id": "USR_1086",
+        "page": "profile",
+        "event_time": "2026-01-17 06:57:00"
+    },
+    {
+        "event_id": "EVT_500885",
+        "user_id": "USR_1058",
+        "page": "home",
+        "event_time": "2026-01-21 12:57:00"
+    },
+    {
+        "event_id": "EVT_500886",
+        "user_id": "USR_1022",
+        "page": "product_details",
+        "event_time": "2026-01-20 03:10:00"
+    },
+    {
+        "event_id": "EVT_500887",
+        "user_id": "USR_1035",
+        "page": "home",
+        "event_time": "2026-06-28 04:31:00"
+    },
+    {
+        "event_id": "EVT_500888",
+        "user_id": "USR_1019",
+        "page": "search",
+        "event_time": "2026-05-14 20:01:00"
+    },
+    {
+        "event_id": "EVT_500889",
+        "user_id": "USR_1037",
+        "page": "cart",
+        "event_time": "2026-06-24 17:59:00"
+    },
+    {
+        "event_id": "EVT_500890",
+        "user_id": "USR_1016",
+        "page": "cart",
+        "event_time": "2026-03-30 13:28:00"
+    },
+    {
+        "event_id": "EVT_500891",
+        "user_id": "USR_1094",
+        "page": "profile",
+        "event_time": "2026-01-06 09:12:00"
+    },
+    {
+        "event_id": "EVT_500892",
+        "user_id": "USR_1008",
+        "page": "home",
+        "event_time": "2026-03-01 16:41:00"
+    },
+    {
+        "event_id": "EVT_500893",
+        "user_id": "USR_1042",
+        "page": "cart",
+        "event_time": "2026-05-29 10:41:00"
+    },
+    {
+        "event_id": "EVT_500894",
+        "user_id": "USR_1082",
+        "page": "product_details",
+        "event_time": "2026-05-05 18:42:00"
+    },
+    {
+        "event_id": "EVT_500895",
+        "user_id": "USR_1089",
+        "page": "checkout",
+        "event_time": "2026-05-21 14:29:00"
+    },
+    {
+        "event_id": "EVT_500896",
+        "user_id": "USR_1038",
+        "page": "checkout",
+        "event_time": "2026-02-03 09:10:00"
+    },
+    {
+        "event_id": "EVT_500897",
+        "user_id": "USR_1033",
+        "page": "search",
+        "event_time": "2026-05-04 11:18:00"
+    },
+    {
+        "event_id": "EVT_500898",
+        "user_id": "USR_1098",
+        "page": "home",
+        "event_time": "2026-02-07 11:18:00"
+    },
+    {
+        "event_id": "EVT_500899",
+        "user_id": "USR_1058",
+        "page": "search",
+        "event_time": "2026-06-08 05:45:00"
+    },
+    {
+        "event_id": "EVT_500900",
+        "user_id": "USR_1068",
+        "page": "product_details",
+        "event_time": "2026-02-16 05:53:00"
+    },
+    {
+        "event_id": "EVT_500901",
+        "user_id": "USR_1090",
+        "page": "profile",
+        "event_time": "2026-06-20 04:10:00"
+    },
+    {
+        "event_id": "EVT_500902",
+        "user_id": "USR_1030",
+        "page": "home",
+        "event_time": "2026-01-11 10:36:00"
+    },
+    {
+        "event_id": "EVT_500903",
+        "user_id": "USR_1016",
+        "page": "cart",
+        "event_time": "2026-03-08 11:11:00"
+    },
+    {
+        "event_id": "EVT_500904",
+        "user_id": "USR_1026",
+        "page": "checkout",
+        "event_time": "2026-01-09 21:20:00"
+    },
+    {
+        "event_id": "EVT_500905",
+        "user_id": "USR_1044",
+        "page": "search",
+        "event_time": "2026-04-06 14:34:00"
+    },
+    {
+        "event_id": "EVT_500906",
+        "user_id": "USR_1020",
+        "page": "checkout",
+        "event_time": "2026-03-19 03:58:00"
+    },
+    {
+        "event_id": "EVT_500907",
+        "user_id": "USR_1003",
+        "page": "cart",
+        "event_time": "2026-05-08 04:29:00"
+    },
+    {
+        "event_id": "EVT_500908",
+        "user_id": "USR_1040",
+        "page": "search",
+        "event_time": "2026-01-02 23:34:00"
+    },
+    {
+        "event_id": "EVT_500909",
+        "user_id": "USR_1064",
+        "page": "product_details",
+        "event_time": "2026-06-15 22:18:00"
+    },
+    {
+        "event_id": "EVT_500910",
+        "user_id": "USR_1060",
+        "page": "product_details",
+        "event_time": "2026-05-27 21:09:00"
+    },
+    {
+        "event_id": "EVT_500911",
+        "user_id": "USR_1072",
+        "page": "profile",
+        "event_time": "2026-04-24 10:44:00"
+    },
+    {
+        "event_id": "EVT_500912",
+        "user_id": "USR_1014",
+        "page": "profile",
+        "event_time": "2026-05-03 01:08:00"
+    },
+    {
+        "event_id": "EVT_500913",
+        "user_id": "USR_1086",
+        "page": "checkout",
+        "event_time": "2026-01-30 09:01:00"
+    },
+    {
+        "event_id": "EVT_500914",
+        "user_id": "USR_1051",
+        "page": "checkout",
+        "event_time": "2026-02-26 14:22:00"
+    },
+    {
+        "event_id": "EVT_500915",
+        "user_id": "USR_1011",
+        "page": "product_details",
+        "event_time": "2026-01-15 19:41:00"
+    },
+    {
+        "event_id": "EVT_500916",
+        "user_id": "USR_1024",
+        "page": "checkout",
+        "event_time": "2026-05-15 07:50:00"
+    },
+    {
+        "event_id": "EVT_500917",
+        "user_id": "USR_1098",
+        "page": "product_details",
+        "event_time": "2026-02-20 00:05:00"
+    },
+    {
+        "event_id": "EVT_500918",
+        "user_id": "USR_1068",
+        "page": "cart",
+        "event_time": "2026-06-23 21:05:00"
+    },
+    {
+        "event_id": "EVT_500919",
+        "user_id": "USR_1065",
+        "page": "cart",
+        "event_time": "2026-02-19 15:20:00"
+    },
+    {
+        "event_id": "EVT_500920",
+        "user_id": "USR_1077",
+        "page": "checkout",
+        "event_time": "2026-05-11 01:58:00"
+    },
+    {
+        "event_id": "EVT_500921",
+        "user_id": "USR_1085",
+        "page": "product_details",
+        "event_time": "2026-04-12 04:45:00"
+    },
+    {
+        "event_id": "EVT_500922",
+        "user_id": "USR_1054",
+        "page": "product_details",
+        "event_time": "2026-04-09 11:00:00"
+    },
+    {
+        "event_id": "EVT_500923",
+        "user_id": "USR_1036",
+        "page": "product_details",
+        "event_time": "2026-03-31 09:28:00"
+    },
+    {
+        "event_id": "EVT_500924",
+        "user_id": "USR_1071",
+        "page": "home",
+        "event_time": "2026-02-25 23:56:00"
+    },
+    {
+        "event_id": "EVT_500925",
+        "user_id": "USR_1056",
+        "page": "profile",
+        "event_time": "2026-04-17 14:18:00"
+    },
+    {
+        "event_id": "EVT_500926",
+        "user_id": "USR_1020",
+        "page": "profile",
+        "event_time": "2026-04-19 23:57:00"
+    },
+    {
+        "event_id": "EVT_500927",
+        "user_id": "USR_1053",
+        "page": "search",
+        "event_time": "2026-05-31 19:05:00"
+    },
+    {
+        "event_id": "EVT_500928",
+        "user_id": "USR_1018",
+        "page": "search",
+        "event_time": "2026-03-19 15:55:00"
+    },
+    {
+        "event_id": "EVT_500929",
+        "user_id": "USR_1067",
+        "page": "product_details",
+        "event_time": "2026-01-17 18:48:00"
+    },
+    {
+        "event_id": "EVT_500930",
+        "user_id": "USR_1048",
+        "page": "home",
+        "event_time": "2026-01-02 13:40:00"
+    },
+    {
+        "event_id": "EVT_500931",
+        "user_id": "USR_1034",
+        "page": "cart",
+        "event_time": "2026-02-14 17:29:00"
+    },
+    {
+        "event_id": "EVT_500932",
+        "user_id": "USR_1090",
+        "page": "checkout",
+        "event_time": "2026-02-05 06:11:00"
+    },
+    {
+        "event_id": "EVT_500933",
+        "user_id": "USR_1048",
+        "page": "product_details",
+        "event_time": "2026-05-22 15:02:00"
+    },
+    {
+        "event_id": "EVT_500934",
+        "user_id": "USR_1038",
+        "page": "checkout",
+        "event_time": "2026-03-19 15:35:00"
+    },
+    {
+        "event_id": "EVT_500935",
+        "user_id": "USR_1094",
+        "page": "cart",
+        "event_time": "2026-02-27 00:50:00"
+    },
+    {
+        "event_id": "EVT_500936",
+        "user_id": "USR_1000",
+        "page": "search",
+        "event_time": "2026-03-09 09:40:00"
+    },
+    {
+        "event_id": "EVT_500937",
+        "user_id": "USR_1081",
+        "page": "cart",
+        "event_time": "2026-02-01 20:42:00"
+    },
+    {
+        "event_id": "EVT_500938",
+        "user_id": "USR_1036",
+        "page": "cart",
+        "event_time": "2026-02-15 15:58:00"
+    },
+    {
+        "event_id": "EVT_500939",
+        "user_id": "USR_1088",
+        "page": "profile",
+        "event_time": "2026-03-04 00:07:00"
+    },
+    {
+        "event_id": "EVT_500940",
+        "user_id": "USR_1097",
+        "page": "product_details",
+        "event_time": "2026-05-07 02:38:00"
+    },
+    {
+        "event_id": "EVT_500941",
+        "user_id": "USR_1095",
+        "page": "product_details",
+        "event_time": "2026-05-29 15:36:00"
+    },
+    {
+        "event_id": "EVT_500942",
+        "user_id": "USR_1055",
+        "page": "product_details",
+        "event_time": "2026-06-10 21:30:00"
+    },
+    {
+        "event_id": "EVT_500943",
+        "user_id": "USR_1088",
+        "page": "home",
+        "event_time": "2026-04-06 16:46:00"
+    },
+    {
+        "event_id": "EVT_500944",
+        "user_id": "USR_1073",
+        "page": "home",
+        "event_time": "2026-03-08 05:37:00"
+    },
+    {
+        "event_id": "EVT_500945",
+        "user_id": "USR_1007",
+        "page": "search",
+        "event_time": "2026-03-23 14:56:00"
+    },
+    {
+        "event_id": "EVT_500946",
+        "user_id": "USR_1088",
+        "page": "search",
+        "event_time": "2026-04-02 05:03:00"
+    },
+    {
+        "event_id": "EVT_500947",
+        "user_id": "USR_1034",
+        "page": "product_details",
+        "event_time": "2026-04-18 20:58:00"
+    },
+    {
+        "event_id": "EVT_500948",
+        "user_id": "USR_1045",
+        "page": "home",
+        "event_time": "2026-03-16 09:33:00"
+    },
+    {
+        "event_id": "EVT_500949",
+        "user_id": "USR_1081",
+        "page": "home",
+        "event_time": "2026-05-12 06:49:00"
+    },
+    {
+        "event_id": "EVT_500950",
+        "user_id": "USR_1080",
+        "page": "search",
+        "event_time": "2026-01-25 19:48:00"
+    },
+    {
+        "event_id": "EVT_500951",
+        "user_id": "USR_1021",
+        "page": "checkout",
+        "event_time": "2026-03-24 10:52:00"
+    },
+    {
+        "event_id": "EVT_500952",
+        "user_id": "USR_1087",
+        "page": "product_details",
+        "event_time": "2026-03-11 21:44:00"
+    },
+    {
+        "event_id": "EVT_500953",
+        "user_id": "USR_1088",
+        "page": "product_details",
+        "event_time": "2026-01-25 17:37:00"
+    },
+    {
+        "event_id": "EVT_500954",
+        "user_id": "USR_1045",
+        "page": "search",
+        "event_time": "2026-01-04 04:33:00"
+    },
+    {
+        "event_id": "EVT_500955",
+        "user_id": "USR_1036",
+        "page": "product_details",
+        "event_time": "2026-05-05 13:21:00"
+    },
+    {
+        "event_id": "EVT_500956",
+        "user_id": "USR_1020",
+        "page": "home",
+        "event_time": "2026-02-25 04:32:00"
+    },
+    {
+        "event_id": "EVT_500957",
+        "user_id": "USR_1028",
+        "page": "search",
+        "event_time": "2026-05-24 19:44:00"
+    },
+    {
+        "event_id": "EVT_500958",
+        "user_id": "USR_1067",
+        "page": "checkout",
+        "event_time": "2026-05-22 22:48:00"
+    },
+    {
+        "event_id": "EVT_500959",
+        "user_id": "USR_1014",
+        "page": "cart",
+        "event_time": "2026-04-28 02:07:00"
+    },
+    {
+        "event_id": "EVT_500960",
+        "user_id": "USR_1016",
+        "page": "home",
+        "event_time": "2026-05-03 11:19:00"
+    },
+    {
+        "event_id": "EVT_500961",
+        "user_id": "USR_1088",
+        "page": "product_details",
+        "event_time": "2026-02-05 14:56:00"
+    },
+    {
+        "event_id": "EVT_500962",
+        "user_id": "USR_1076",
+        "page": "checkout",
+        "event_time": "2026-03-29 05:45:00"
+    },
+    {
+        "event_id": "EVT_500963",
+        "user_id": "USR_1038",
+        "page": "home",
+        "event_time": "2026-01-31 07:08:00"
+    },
+    {
+        "event_id": "EVT_500964",
+        "user_id": "USR_1088",
+        "page": "search",
+        "event_time": "2026-06-26 07:19:00"
+    },
+    {
+        "event_id": "EVT_500965",
+        "user_id": "USR_1016",
+        "page": "search",
+        "event_time": "2026-02-03 02:27:00"
+    },
+    {
+        "event_id": "EVT_500966",
+        "user_id": "USR_1088",
+        "page": "home",
+        "event_time": "2026-01-20 00:49:00"
+    },
+    {
+        "event_id": "EVT_500967",
+        "user_id": "USR_1061",
+        "page": "cart",
+        "event_time": "2026-01-11 06:06:00"
+    },
+    {
+        "event_id": "EVT_500968",
+        "user_id": "USR_1004",
+        "page": "profile",
+        "event_time": "2026-05-12 18:03:00"
+    },
+    {
+        "event_id": "EVT_500969",
+        "user_id": "USR_1060",
+        "page": "home",
+        "event_time": "2026-03-06 01:04:00"
+    },
+    {
+        "event_id": "EVT_500970",
+        "user_id": "USR_1038",
+        "page": "profile",
+        "event_time": "2026-01-03 03:50:00"
+    },
+    {
+        "event_id": "EVT_500971",
+        "user_id": "USR_1015",
+        "page": "checkout",
+        "event_time": "2026-02-22 18:57:00"
+    },
+    {
+        "event_id": "EVT_500972",
+        "user_id": "USR_1025",
+        "page": "search",
+        "event_time": "2026-06-21 11:01:00"
+    },
+    {
+        "event_id": "EVT_500973",
+        "user_id": "USR_1011",
+        "page": "search",
+        "event_time": "2026-03-13 18:22:00"
+    },
+    {
+        "event_id": "EVT_500974",
+        "user_id": "USR_1045",
+        "page": "search",
+        "event_time": "2026-05-09 23:39:00"
+    },
+    {
+        "event_id": "EVT_500975",
+        "user_id": "USR_1030",
+        "page": "checkout",
+        "event_time": "2026-05-26 02:06:00"
+    },
+    {
+        "event_id": "EVT_500976",
+        "user_id": "USR_1074",
+        "page": "home",
+        "event_time": "2026-05-16 06:45:00"
+    },
+    {
+        "event_id": "EVT_500977",
+        "user_id": "USR_1024",
+        "page": "product_details",
+        "event_time": "2026-02-13 17:00:00"
+    },
+    {
+        "event_id": "EVT_500978",
+        "user_id": "USR_1092",
+        "page": "home",
+        "event_time": "2026-02-24 16:54:00"
+    },
+    {
+        "event_id": "EVT_500979",
+        "user_id": "USR_1090",
+        "page": "cart",
+        "event_time": "2026-04-04 22:37:00"
+    },
+    {
+        "event_id": "EVT_500980",
+        "user_id": "USR_1023",
+        "page": "cart",
+        "event_time": "2026-06-22 03:11:00"
+    },
+    {
+        "event_id": "EVT_500981",
+        "user_id": "USR_1045",
+        "page": "cart",
+        "event_time": "2026-04-19 06:32:00"
+    },
+    {
+        "event_id": "EVT_500982",
+        "user_id": "USR_1029",
+        "page": "cart",
+        "event_time": "2026-01-29 10:07:00"
+    },
+    {
+        "event_id": "EVT_500983",
+        "user_id": "USR_1059",
+        "page": "home",
+        "event_time": "2026-05-14 04:31:00"
+    },
+    {
+        "event_id": "EVT_500984",
+        "user_id": "USR_1097",
+        "page": "product_details",
+        "event_time": "2026-06-30 09:35:00"
+    },
+    {
+        "event_id": "EVT_500985",
+        "user_id": "USR_1092",
+        "page": "home",
+        "event_time": "2026-01-22 10:31:00"
+    },
+    {
+        "event_id": "EVT_500986",
+        "user_id": "USR_1014",
+        "page": "cart",
+        "event_time": "2026-03-14 14:38:00"
+    },
+    {
+        "event_id": "EVT_500987",
+        "user_id": "USR_1094",
+        "page": "product_details",
+        "event_time": "2026-06-25 14:14:00"
+    },
+    {
+        "event_id": "EVT_500988",
+        "user_id": "USR_1070",
+        "page": "cart",
+        "event_time": "2026-03-16 13:12:00"
+    },
+    {
+        "event_id": "EVT_500989",
+        "user_id": "USR_1008",
+        "page": "cart",
+        "event_time": "2026-06-23 11:11:00"
+    },
+    {
+        "event_id": "EVT_500990",
+        "user_id": "USR_1001",
+        "page": "profile",
+        "event_time": "2026-05-06 21:06:00"
+    },
+    {
+        "event_id": "EVT_500991",
+        "user_id": "USR_1050",
+        "page": "cart",
+        "event_time": "2026-05-14 21:43:00"
+    },
+    {
+        "event_id": "EVT_500992",
+        "user_id": "USR_1010",
+        "page": "home",
+        "event_time": "2026-02-06 12:25:00"
+    },
+    {
+        "event_id": "EVT_500993",
+        "user_id": "USR_1088",
+        "page": "checkout",
+        "event_time": "2026-01-27 23:59:00"
+    },
+    {
+        "event_id": "EVT_500994",
+        "user_id": "USR_1021",
+        "page": "home",
+        "event_time": "2026-04-04 06:21:00"
+    },
+    {
+        "event_id": "EVT_500995",
+        "user_id": "USR_1025",
+        "page": "checkout",
+        "event_time": "2026-04-14 03:14:00"
+    },
+    {
+        "event_id": "EVT_500996",
+        "user_id": "USR_1054",
+        "page": "profile",
+        "event_time": "2026-05-08 08:48:00"
+    },
+    {
+        "event_id": "EVT_500997",
+        "user_id": "USR_1091",
+        "page": "checkout",
+        "event_time": "2026-06-01 08:48:00"
+    },
+    {
+        "event_id": "EVT_500998",
+        "user_id": "USR_1082",
+        "page": "cart",
+        "event_time": "2026-04-02 15:42:00"
+    },
+    {
+        "event_id": "EVT_500999",
+        "user_id": "USR_1077",
+        "page": "cart",
+        "event_time": "2026-05-05 16:17:00"
+    }
+]
